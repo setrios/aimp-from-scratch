@@ -1,0 +1,64 @@
+<%- include('head.html') %>
+<main>
+    <section>
+        <h1 data-i18n="ai-prompt-marketplace">AI Prompt Marketplace</h1>
+        <img src="/images/seagul.png" alt="seagul" style="width: 100%;">
+        <a href="/prompt-list"><button data-i18n="catalog">Catalog</button></a>
+        <h3 data-i18n="popular-prompts">Popular Prompts</h3>
+    </section>
+    <section>
+        <!-- use divs for cards as table is not "TABable" -->
+        <% for (var i = 0; i < products.length; i++) { %>
+            <a href="/prompt">
+                <div class="card" style="max-width: 304px;">
+                    <img
+                        src="<%= products[i].image %>"
+                        alt="product_image"
+                        style="width: 100%;"
+                    />
+                    <h5><%= products[i].name %></h5>
+                    <p><%= products[i].description %></p>
+                    <p><%= products[i].author %></p>
+                    <h4>$<%= products[i].price %></h4>
+                </div>
+            </a>
+        <% } %>
+        <a href="/prompt-list"><button data-i18n="see-more">See More</button></a>
+    </section>
+</main>
+
+<!-- schema.org is a standard that search engines (Google, Bing, etc.) use to understand the content of a page -->
+<!-- "availability": "https://schema.org/InStock"  tells Google and other crawlers that the product is currently available for purchase -->
+<script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+        <% products.forEach(function(product, i) { %>
+        {
+            "@type": "ListItem",
+            "position": <%= i + 1 %>,
+            "url": "/prompt",
+            "item": {
+            "@type": "Product",
+            "name": "<%= product.name %>",
+            "description": "<%= product.description %>",
+            "image": "<%= product.image %>",
+            "brand": {
+                "@type": "Person",
+                "name": "<%= product.author %>"
+            },
+            "offers": {
+                "@type": "Offer",
+                "priceCurrency": "<%= product.currency %>",
+                "price": "<%= product.price %>",
+                "availability": "https://schema.org/InStock" 
+            }
+            }
+        }<% if (i !== products.length - 1) { %>,<% } %>
+        <% }); %>
+    ]
+    }
+</script>
+
+<%- include('foot.html') %>

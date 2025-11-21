@@ -1,0 +1,24 @@
+<%- include('head.html') %>
+
+<main>
+    <a href="/">Back</a>
+    <h1 data-i18n="sell-your-prompt">Sell your prompt</h1> <!-- use of i18n -->
+
+    <form action="/sell-prompt-form" method="post">
+        <label for="prompt-title" data-i18n="prompt-title">Prompt Title</label><br>
+        <input type="text" id="prompt-title" name="prompt-title" required><br><br>
+
+        <label for="prompt-description" data-i18n="prompt-description">Prompt Description</label><br>
+        <textarea id="prompt-description" name="prompt-description" rows="5" cols="40" placeholder="Enter description here..." required></textarea><br><br>
+
+        <label for="actual-prompt" data-i18n="actual-prompt">Actual Prompt</label><br>
+        <textarea id="actual-prompt" name="actual-prompt" rows="5" cols="40" placeholder="Enter prompt here..." required></textarea><br><br>
+
+        <label for="images" data-i18n="upload-images">Upload images here</label><br>
+        <input type="file" id="images" name="images" multiple><br><br> <!-- not required -->
+
+        <input type="submit" value="Submit">
+    </form>
+
+</main>
+<%- include('foot.html') %>

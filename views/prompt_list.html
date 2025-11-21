@@ -1,0 +1,90 @@
+<%- include('head.html') %>
+<main>
+    <section>
+        <h3 data-i18n="product-list">Product List</h3> <!-- use of i18n -->
+        <p>Midjourney > Nature</p>
+        <!-- in label using for="id" -->
+        <label for="sort" data-i18n="sort-by">Sort by</label>
+        <select name="sort_order" id="sort">
+            <option value="popularity" selected>Popularity</option>
+            <option value="recent">Recently added</option>
+            <option value="lowest_price">Lowest price</option>
+            <option value="highest_price">Highest price</option>
+        </select>
+    </section>
+    <hr>
+    <section>
+        <!-- use aside for filters-->
+        <aside class="col-2">
+            <h4 data-i18n="filters">Filters</h4>
+            <!-- fieldset is more propper way to set list of checkboxes -->
+            <fieldset>
+                <legend>Category 1</legend>
+                <!-- in label using for="id" -->
+                <div><label for="f1">Filter 1</label><input type="checkbox" name="f1" id="f1"></div>
+                <div><label for="f2">Filter 2</label><input type="checkbox" name="f2" id="f2"></div>
+                <div><label for="f3">Filter 3</label><input type="checkbox" name="f3" id="f3"></div>
+                <div><label for="f4">Filter 4</label><input type="checkbox" name="f4" id="f4"></div>
+            </fieldset>
+            <fieldset>
+                <legend>Category 2</legend>
+                <div><label for="f1">Filter 1</label><input type="checkbox" name="f1" id="f1"></div>
+                <div><label for="f2">Filter 2</label><input type="checkbox" name="f2" id="f2"></div>
+                <div><label for="f3">Filter 3</label><input type="checkbox" name="f3" id="f3"></div>
+                <div><label for="f4">Filter 4</label><input type="checkbox" name="f4" id="f4"></div>
+            </fieldset>
+        </aside>
+        <div class="col-8">
+            <!-- use divs for cards as table is not "TABable" -->
+            <% for (var i = 0; i < products.length; i++) { %>
+                <a href="/prompt">
+                    <div class="card" style="max-width: 304px;">
+                        <img
+                            src="<%= products[i].image %>"
+                            alt="product_image"
+                            style="width: 100%;"
+                        />
+                        <h5><%= products[i].name %></h5>
+                        <p><%= products[i].description %></p>
+                        <p><%= products[i].author %></p>
+                        <h4>$<%= products[i].price %></h4>
+                    </div>
+                </a>
+            <% } %>
+        </div>
+    </section>
+</main>
+
+<script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+        <% products.forEach(function(product, i) { %>
+        {
+            "@type": "ListItem",
+            "position": <%= i + 1 %>,
+            "url": "/prompt",
+            "item": {
+            "@type": "Product",
+            "name": "<%= product.name %>",
+            "description": "<%= product.description %>",
+            "image": "<%= product.image %>",
+            "brand": {
+                "@type": "Person",
+                "name": "<%= product.author %>"
+            },
+            "offers": {
+                "@type": "Offer",
+                "priceCurrency": "<%= product.currency %>",
+                "price": "<%= product.price %>",
+                "availability": "https://schema.org/InStock" 
+            }
+            }
+        }<% if (i !== products.length - 1) { %>,<% } %>
+        <% }); %>
+    ]
+    }
+</script>
+
+<%- include('foot.html') %>

@@ -1,0 +1,136 @@
+<%- include('head.html') %>
+<main>
+    <section class="starter">
+        <div class="col-4">
+            <!-- picture, unlike img, lets the browser to use different images depending on the screen size -->
+            <picture>
+                <!-- source srcset is used to specify all available image sizes and the URL of each one -->
+                <source srcset="/images/product_image.png" media="(min-width: 1024px)"> <!-- for big screen -->
+                <!-- <source srcset="/images/product_image_small.png" media="(min-width: 1024px)"> --> <!-- for small screen -->
+                <img src="/images/product_image.png" alt="product_image" />
+            </picture>
+        </div>
+        <div class="col-4">
+            <h3>Prompt for something</h3>
+            <a href=""><button>tag</button></a>
+            <a href=""><button>longer tag</button></a>
+            <a href=""><button>longer longer tag</button></a>
+            <a href=""><button>tag</button></a>
+            <h4>9.99$</h4>
+            <a href=""><button data-i18n="add-to-cart">Add to cart</button></a>
+        </div>
+    </section>
+    <section class="desctiption autor">
+        <div class="col-5">
+            <h4 data-i18n="description">Description</h4>
+            <p>
+                Fusce nec ultrices ante. Praesent elementum rhoncus nibh, non venenatis erat. 
+                Quisque vel dictum dui. Nam vehicula, libero a egestas iaculis, dui dolor dapibus elit, 
+                et sollicitudin diam purus dapibus libero. Nulla venenatis, nisi ac aliquam sagittis, 
+                velit lorem efficitur justo, id tincidunt nunc erat eu sem. Pellentesque venenatis urna ipsum, 
+                id tincidunt arcu ullamcorper eu. Aenean sagittis ipsum non nisl mattis, 
+                a pellentesque odio consequat.
+            </p>
+            <p>
+                Aliquam cursus bibendum elit, sed fermentum enim interdum rutrum. 
+                Aliquam tortor ante, varius sed nulla sed, auctor tristique ligula. 
+                Donec vel lacus id ligula tempus tempor. Vestibulum blandit vel turpis quis euismod. 
+                Sed egestas cursus turpis, vel convallis massa imperdiet id. Duis ornare, nisl a mollis interdum, 
+                massa lacus vestibulum orci, sit amet efficitur velit sem id sapien. Duis fringilla turpis 
+                vitae cursus sagittis. Maecenas vestibulum, tortor at posuere posuere, ex est varius libero, 
+                nec finibus odio nulla pulvinar orci.
+            </p>
+        </div>
+        <div class="col-3">
+            <div class="author-card" style="max-width: 304px;">
+                <img src="images/user.png" alt="product_image" style="width: 100%;">
+                <h5>authornickname</h5>
+                <hr>
+                <p>
+                    Mauris finibus, leo id feugiat vulputate, eros augue efficitur libero, 
+                    et posuere metus leo sit amet leo. Donec euismod sollicitudin arcu vel tempus. 
+                    Duis viverra mauris id urna placerat, id facilisis augue feugiat.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section class="similar">
+        <h4 data-i18n="similar-prompts">Similar Prompts</h4>
+        <div>
+            <% for (var i = 0; i < products.length; i++) { %>
+                <a href="/prompt">
+                    <div class="card" style="max-width: 304px;">
+                        <img
+                            src="<%= products[i].image %>"
+                            alt="product_image"
+                            style="width: 100%;"
+                        />
+                        <h5><%= products[i].name %></h5>
+                        <p><%= products[i].description %></p>
+                        <p><%= products[i].author %></p>
+                        <h4>$<%= products[i].price %></h4>
+                    </div>
+                </a>
+            <% } %>
+        </div>
+    </section>
+    <section class="reviews">
+        <div>
+            <h4 data-i18n="reviews">Reviews</h4>
+            <hr>
+            <button data-i18n="add-review">Add review</button>
+        </div>
+        <div>
+            <% for (var i = 0; i < 4; i++) { %>
+                <a href="">
+                    <div class="customer-card">
+                        <div>
+                            <img src="images/user.png" alt="product_image" style="width: 40px;">
+                            <h5>nickname</h5>
+                        </div>
+                        <hr>
+                        <p>
+                            Mauris finibus, leo id feugiat vulputate, eros augue efficitur libero, 
+                            et posuere metus leo sit amet leo. Donec euismod sollicitudin arcu vel tempus. 
+                            Duis viverra mauris id urna placerat, id facilisis augue feugiat.
+                        </p>
+                    </div>
+                </a>
+            <% } %>
+        </div>
+    </section>
+</main>
+
+<script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+        <% products.forEach(function(product, i) { %>
+        {
+            "@type": "ListItem",
+            "position": <%= i + 1 %>,
+            "url": "/prompt",
+            "item": {
+            "@type": "Product",
+            "name": "<%= product.name %>",
+            "description": "<%= product.description %>",
+            "image": "<%= product.image %>",
+            "brand": {
+                "@type": "Person",
+                "name": "<%= product.author %>"
+            },
+            "offers": {
+                "@type": "Offer",
+                "priceCurrency": "<%= product.currency %>",
+                "price": "<%= product.price %>",
+                "availability": "https://schema.org/InStock" 
+            }
+            }
+        }<% if (i !== products.length - 1) { %>,<% } %>
+        <% }); %>
+    ]
+    }
+</script>
+
+<%- include('foot.html') %>

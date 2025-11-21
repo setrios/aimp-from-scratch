@@ -1,0 +1,29 @@
+
+<%- include('head.html') %>
+<main>
+    <h3 data-i18n="shopping-cart-items"></h3> <!-- use of i18n -->
+    <section class="col-5">
+        <% for (var i = 0; i < 4; i++) { %>
+            <div class="card-in-cart" style="max-width: 789px;">
+                <img src="images/product_image.png" alt="product_image" style="width: 310px;">
+                <div>
+                    <div>
+                        <h5>Prompt for something</h5>
+                        <p>Author</p>
+                        <a href="" data-i18n="delete"></a>
+                    </div>
+                    <div>
+                        <h4>9.99$</h4>
+                    </div>
+                </div>
+            </div>
+        <% } %>
+    </section>
+    <section class="col-3">
+        <h4 data-i18n="checkout"></h4>
+        <h5><span data-i18n="subtotal"></span>: 99.9$</h5>
+        <h5><span data-i18n="discount"></span>: -9.9$</h5>
+        <h4><span data-i18n="total"></span>: 90.0$</h4>
+    </section>
+</main>
+<%- include('foot.html') %>

@@ -1,0 +1,36 @@
+{
+  "popular-prompts": "популярні промпти",
+  "catalog": "каталог",
+  "see-more": "більше",
+
+	"product-list": "продукти",
+  "sort-by": "сортувати за",
+  "filters": "фільтри",
+
+  "description": "опис",
+  "similar-prompts": "схожі промпти",
+  "reviews": "відгуки",
+  "add-review": "додати відгук",
+
+	"shopping-cart-items": "товари в кошику",
+  "delete": "видалити",
+  "checkout": "оформлення замовлення",
+  "subtotal": "проміжна вартість",
+  "discount": "знижка",
+  "total": "фінальна вартість",
+
+  "sell-your-prompt": "додати свій промпт",
+	"cart": "кошик",
+	"login": "увійти",
+	"signup": "зареєструватись",
+
+  "email": "електронна пошта",
+  "password": "пароль",
+  "confirm-password": "підтвердження паролю",
+
+  "prompt-title": "назва промпту",
+  "prompt-description": "опис промпту",
+  "actual-prompt": "промпт",
+  "upload-images": "завантажити зображення тут"
+
+}

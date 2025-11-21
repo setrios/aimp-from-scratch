@@ -1,0 +1,35 @@
+{
+  "popular-prompts": "popular prompts",
+  "catalog": "catalog",
+  "see-more": "see more",
+
+  "product-list": "product list",
+  "sort-by": "sort by",
+  "filters": "filters",
+
+  "description": "description",
+  "similar-prompts": "similar prompts",
+  "reviews": "reviews",
+  "add-review": "add review",
+
+  "shopping-cart-items": "shopping cat items",
+  "delete": "delete",
+  "checkout": "checkout",
+  "subtotal": "subtotal",
+  "discount": "discount",
+  "total": "total",
+
+  "sell-your-prompt": "sell your prompt",
+  "cart": "cart",
+  "login": "log in",
+  "signup": "sign up",
+
+  "email": "email",
+  "password": "password",
+  "confirm-password": "confirm password",
+
+  "prompt-title": "prompt title",
+  "prompt-description": "prompt description",
+  "actual-prompt": "actual prompt",
+  "upload-images": "upload images here"
+}
