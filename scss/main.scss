@@ -1,40 +1,27 @@
-// SASS 7-1 Architecture - Main File
+@charset "UTF-8";
 
 // 1. Abstracts
-@import 'abstracts/variables';
-@import 'abstracts/functions';
-@import 'abstracts/mixins';
-@import 'abstracts/placeholders';
+@import "abstracts/variables";
+@import "abstracts/mixins";
 
-// 2. Vendors
-// @import 'vendors/normalize';
+// 2. Base
+@import "base/reset";
+@import "base/typography";
 
-// 3. Base
-@import 'base/reset';
-@import 'base/typography';
-@import 'base/base';
+// 3. Layout
+@import "layout/grid";
+@import "layout/header";
+@import "layout/footer";
 
-// 4. Layout
-@import 'layout/grid';
-@import 'layout/header';
-@import 'layout/footer';
-// @import 'layout/navigation';
+// 4. Components
+@import "components/buttons";
+@import "components/cards";
+@import "components/forms";
 
-// 5. Components
-@import 'components/buttons';
-@import 'components/product-card';
-@import 'components/cart-item';
-@import 'components/author-card';
-@import 'components/review-card';
-@import 'components/filters';
-
-// 6. Pages
-@import 'pages/home';
-@import 'pages/auth';
-@import 'pages/cart';
-@import 'pages/catalog';
-@import 'pages/prompt-detail';
-@import 'pages/sell';
-
-// 7. Themes
-// @import 'themes/default';
+// 5. Pages
+@import "pages/home";
+@import "pages/auth";
+@import "pages/catalog";
+@import "pages/detail";
+// Note: Cart and Sell-prompt reuse components, 
+// so specific page files might not be strictly needed if styles are generic enough.

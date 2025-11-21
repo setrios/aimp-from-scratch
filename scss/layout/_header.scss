@@ -1,20 +1,51 @@
 .header {
-  &__logo-link{
+    @include flex-between;
+    padding: $spacing-md $spacing-xl;
+    border-bottom: 1px solid $color-border;
+    background-color: $color-bg;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 
-}
-  &__logo-img{
+    &__logo-img {
+        height: 40px;
+    }
 
-}
-  &__search{
+    &__search {
+        padding: $spacing-sm $spacing-md;
+        border: 1px solid $color-border;
+        border-radius: $radius-md;
+        width: 300px;
 
-}
-  &__link{
+        &:focus {
+            outline: none;
+            border-color: $color-primary;
+        }
+    }
 
-}
-  &__link--login{
+    &__link {
+        margin-left: $spacing-md;
+        font-weight: 500;
+        transition: color 0.2s;
 
-}
-  &__link--signup{
+        &:hover {
+            color: $color-primary;
+        }
 
-}
+        &--login,
+        &--signup {
+            padding: $spacing-sm $spacing-md;
+            border-radius: $radius-sm;
+        }
+
+        &--signup {
+            background-color: $color-primary;
+            color: white;
+
+            &:hover {
+                background-color: darken($color-primary, 10%);
+                color: white;
+            }
+        }
+    }
 }

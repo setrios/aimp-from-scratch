@@ -1,8 +1,21 @@
 .footer {
-  &__text{
+    padding: $spacing-xl;
+    background-color: $color-bg-light;
+    text-align: center;
+    border-top: 1px solid $color-border;
+    margin-top: auto;
 
-}
-  &__lang-link{
+    &__text {
+        color: $color-text-muted;
+    }
 
-}
+    &__lang-link {
+        color: $color-primary;
+        font-weight: bold;
+        margin: 0 5px;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
 }

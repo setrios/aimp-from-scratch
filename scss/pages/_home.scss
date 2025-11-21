@@ -1,164 +1,35 @@
-.starter{
+.hero {
+  text-align: center;
+  margin-bottom: $spacing-xxl;
 
-}
-.desctiption{
+  &__title {
+    font-size: 2.5rem;
+    color: $color-primary;
+  }
 
-}
-.autor{
+  &__image {
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: $radius-md;
+    margin: $spacing-lg 0;
+  }
 
+  &__subtitle {
+    margin-top: $spacing-xl;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: $color-secondary;
+  }
 }
-.prompt {
-  &-detail{
 
-}
-  &-detail__starter{
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: $spacing-lg;
+  margin-bottom: $spacing-xl;
 
-}
-  &-detail__image-wrapper{
-
-}
-  &-detail__picture{
-
-}
-  &-detail__image{
-
-}
-  &-detail__info{
-
-}
-  &-detail__title{
-
-}
-  &-detail__tag-link{
-
-}
-  &-detail__tag{
-
-}
-  &-detail__price{
-
-}
-  &-detail__cta-link{
-
-}
-  &-detail__cta-button{
-
-}
-  &-detail__description{
-
-}
-  &-detail__description-content{
-
-}
-  &-detail__description-title{
-
-}
-  &-detail__description-text{
-
-}
-  &-detail__author-wrapper{
-
-}
-}
-.col {
-  &-4{
-
-}
-  &-5{
-
-}
-  &-3{
-
-}
-}
-.author {
-  &-card{
-
-}
-  &-card__image{
-
-}
-  &-card__nickname{
-
-}
-  &-card__divider{
-
-}
-  &-card__bio{
-
-}
-}
-.similar {
-  &-prompts{
-
-}
-  &-prompts__title{
-
-}
-  &-prompts__grid{
-
-}
-}
-.product {
-  &-card-link{
-
-}
-  &-card{
-
-}
-  &-card__image{
-
-}
-  &-card__title{
-
-}
-  &-card__description{
-
-}
-  &-card__author{
-
-}
-  &-card__price{
-
-}
-}
-.reviews {
-  &__header{
-
-}
-  &__title{
-
-}
-  &__divider{
-
-}
-  &__add-button{
-
-}
-  &__list{
-
-}
-}
-.review {
-  &-card-link{
-
-}
-  &-card{
-
-}
-  &-card__header{
-
-}
-  &-card__avatar{
-
-}
-  &-card__nickname{
-
-}
-  &-card__divider{
-
-}
-  &-card__text{
-
-}
+  &__more-link {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
 }

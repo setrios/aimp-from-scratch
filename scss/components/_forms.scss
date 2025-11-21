@@ -1,0 +1,40 @@
+.auth-form, .sell-form {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+
+  &__label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: $color-secondary;
+  }
+
+  &__input, &__textarea {
+    width: 100%;
+    padding: $spacing-md;
+    margin-top: $spacing-sm;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    font-family: inherit;
+
+    &:focus {
+      outline: none;
+      border-color: $color-primary;
+      box-shadow: 0 0 0 3px $color-primary-dimmed;
+    }
+  }
+
+  &__submit {
+    width: 100%;
+    padding: $spacing-md;
+    background-color: $color-primary;
+    color: white;
+    border-radius: $radius-md;
+    font-weight: bold;
+    margin-top: $spacing-md;
+
+    &:hover {
+      background-color: darken($color-primary, 5%);
+    }
+  }
+}

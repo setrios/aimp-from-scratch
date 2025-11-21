@@ -1,0 +1,36 @@
+.prompt-detail {
+    &__picture img {
+        border-radius: $radius-md;
+        width: 100%;
+    }
+
+    &__tag-link {
+        display: inline-block;
+        margin: 0 $spacing-sm $spacing-sm 0;
+    }
+
+    &__price {
+        font-size: 2rem;
+        color: $color-primary;
+        margin: $spacing-lg 0;
+    }
+
+    &__description-content {
+        line-height: 1.8;
+    }
+}
+
+.reviews {
+    margin-top: $spacing-xxl;
+
+    &__header {
+        @include flex-between;
+        margin-bottom: $spacing-lg;
+    }
+
+    &__divider {
+        flex-grow: 1;
+        margin: 0 $spacing-lg;
+        border-top: 1px solid $color-border;
+    }
+}
