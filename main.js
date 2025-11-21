@@ -100,7 +100,7 @@ app.listen(3000, () =>
 });
 
 // run node
-// sudo docker run -p 3000:3000 -it --rm -v "$PWD:$PWD" -w "$PWD" node bash
+// sudo docker run -p 3000:3000 --name some_node -it --rm -v "$PWD:$PWD" -w "$PWD" node bash
 
 // run serever
 // node main.js

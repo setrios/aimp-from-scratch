@@ -1,0 +1,66 @@
+// -----------------------------------------------------------------------------
+// Catalog Page (Product List)
+// -----------------------------------------------------------------------------
+
+.catalog-page {
+  padding-top: $spacing-xl;
+  
+  &__header {
+    margin-bottom: $spacing-lg;
+  }
+  
+  &__title {
+    font-size: 2rem;
+    margin-bottom: $spacing-sm;
+  }
+  
+  &__breadcrumb {
+    font-size: $font-size-small;
+    color: $color-text-muted;
+    margin-bottom: $spacing-md;
+  }
+  
+  &__sort-label {
+    display: inline-block;
+    font-weight: $font-weight-semibold;
+    margin-right: $spacing-sm;
+    margin-bottom: $spacing-xs;
+  }
+  
+  &__sort-select {
+    display: inline-block;
+    width: auto;
+    min-width: 200px;
+    padding: $spacing-xs $spacing-sm;
+  }
+  
+  &__divider {
+    margin: $spacing-lg 0;
+  }
+  
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-lg;
+    
+    @include respond-to(md) {
+      flex-direction: row;
+    }
+  }
+}
+
+// Product grid in catalog
+.catalog-page .product-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-lg;
+  
+  @include respond-to(sm) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  @include respond-to(lg) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

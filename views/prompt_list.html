@@ -1,53 +1,73 @@
 <%- include('head.html') %>
-<main>
-    <section>
-        <h3 data-i18n="product-list">Product List</h3> <!-- use of i18n -->
-        <p>Midjourney > Nature</p>
-        <!-- in label using for="id" -->
-        <label for="sort" data-i18n="sort-by">Sort by</label>
-        <select name="sort_order" id="sort">
+<main class="catalog-page">
+    <section class="catalog-page__header">
+        <h3 class="catalog-page__title" data-i18n="product-list">Product List</h3>
+        <p class="catalog-page__breadcrumb">Midjourney > Nature</p>
+        <label for="sort" class="catalog-page__sort-label" data-i18n="sort-by">Sort by</label>
+        <select name="sort_order" id="sort" class="catalog-page__sort-select">
             <option value="popularity" selected>Popularity</option>
             <option value="recent">Recently added</option>
             <option value="lowest_price">Lowest price</option>
             <option value="highest_price">Highest price</option>
         </select>
     </section>
-    <hr>
-    <section>
-        <!-- use aside for filters-->
-        <aside class="col-2">
-            <h4 data-i18n="filters">Filters</h4>
-            <!-- fieldset is more propper way to set list of checkboxes -->
-            <fieldset>
-                <legend>Category 1</legend>
-                <!-- in label using for="id" -->
-                <div><label for="f1">Filter 1</label><input type="checkbox" name="f1" id="f1"></div>
-                <div><label for="f2">Filter 2</label><input type="checkbox" name="f2" id="f2"></div>
-                <div><label for="f3">Filter 3</label><input type="checkbox" name="f3" id="f3"></div>
-                <div><label for="f4">Filter 4</label><input type="checkbox" name="f4" id="f4"></div>
+    <hr class="catalog-page__divider">
+    <section class="catalog-page__content">
+        <aside class="filters col-2">
+            <h4 class="filters__title" data-i18n="filters">Filters</h4>
+            <fieldset class="filters__group">
+                <legend class="filters__group-title">Category 1</legend>
+                <div class="filters__item">
+                    <label for="f1" class="filters__label">Filter 1</label>
+                    <input type="checkbox" name="f1" id="f1" class="filters__checkbox">
+                </div>
+                <div class="filters__item">
+                    <label for="f2" class="filters__label">Filter 2</label>
+                    <input type="checkbox" name="f2" id="f2" class="filters__checkbox">
+                </div>
+                <div class="filters__item">
+                    <label for="f3" class="filters__label">Filter 3</label>
+                    <input type="checkbox" name="f3" id="f3" class="filters__checkbox">
+                </div>
+                <div class="filters__item">
+                    <label for="f4" class="filters__label">Filter 4</label>
+                    <input type="checkbox" name="f4" id="f4" class="filters__checkbox">
+                </div>
             </fieldset>
-            <fieldset>
-                <legend>Category 2</legend>
-                <div><label for="f1">Filter 1</label><input type="checkbox" name="f1" id="f1"></div>
-                <div><label for="f2">Filter 2</label><input type="checkbox" name="f2" id="f2"></div>
-                <div><label for="f3">Filter 3</label><input type="checkbox" name="f3" id="f3"></div>
-                <div><label for="f4">Filter 4</label><input type="checkbox" name="f4" id="f4"></div>
+            <fieldset class="filters__group">
+                <legend class="filters__group-title">Category 2</legend>
+                <div class="filters__item">
+                    <label for="f1" class="filters__label">Filter 1</label>
+                    <input type="checkbox" name="f1" id="f1" class="filters__checkbox">
+                </div>
+                <div class="filters__item">
+                    <label for="f2" class="filters__label">Filter 2</label>
+                    <input type="checkbox" name="f2" id="f2" class="filters__checkbox">
+                </div>
+                <div class="filters__item">
+                    <label for="f3" class="filters__label">Filter 3</label>
+                    <input type="checkbox" name="f3" id="f3" class="filters__checkbox">
+                </div>
+                <div class="filters__item">
+                    <label for="f4" class="filters__label">Filter 4</label>
+                    <input type="checkbox" name="f4" id="f4" class="filters__checkbox">
+                </div>
             </fieldset>
         </aside>
-        <div class="col-8">
-            <!-- use divs for cards as table is not "TABable" -->
+        <div class="product-grid col-8">
             <% for (var i = 0; i < products.length; i++) { %>
-                <a href="/prompt">
-                    <div class="card" style="max-width: 304px;">
+                <a href="/prompt" class="product-card-link">
+                    <div class="product-card" style="max-width: 304px;">
                         <img
                             src="<%= products[i].image %>"
                             alt="product_image"
+                            class="product-card__image"
                             style="width: 100%;"
                         />
-                        <h5><%= products[i].name %></h5>
-                        <p><%= products[i].description %></p>
-                        <p><%= products[i].author %></p>
-                        <h4>$<%= products[i].price %></h4>
+                        <h5 class="product-card__title"><%= products[i].name %></h5>
+                        <p class="product-card__description"><%= products[i].description %></p>
+                        <p class="product-card__author"><%= products[i].author %></p>
+                        <h4 class="product-card__price">$<%= products[i].price %></h4>
                     </div>
                 </a>
             <% } %>

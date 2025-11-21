@@ -3,27 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <title>Signup</title>
 </head>
 <body>
-    <main>
-        <a href="/">Back</a>
-        <h1 data-i18n="signup">Sign up</h1> <!-- use of i18n -->
+    <main class="auth-page">
+        <a href="/" class="auth-page__back-link">Back</a>
+        <h1 class="auth-page__title" data-i18n="signup">Sign up</h1>
 
-        <form action="/signup-form" method="post">
-            <label for="email" data-i18n="email">email:</label><br>
-            <input type="email" id="email" name="email" required><br><br>
+        <form action="/signup-form" method="post" class="auth-form">
+            <label for="email" class="auth-form__label" data-i18n="email">email:</label><br>
+            <input type="email" id="email" name="email" class="auth-form__input auth-form__input--email" required><br><br>
 
-            <label for="password" data-i18n="password">password:</label><br>
-            <input type="password" id="password" name="password" required><br><br>
+            <label for="password" class="auth-form__label" data-i18n="password">password:</label><br>
+            <input type="password" id="password" name="password" class="auth-form__input auth-form__input--password" required><br><br>
 
-            <label for="password-confirm" data-i18n="confirm-password">password again:</label><br>
-            <input type="password" id="password-confirm" name="password-confirm" required><br><br>
+            <label for="password-confirm" class="auth-form__label" data-i18n="confirm-password">password again:</label><br>
+            <input type="password" id="password-confirm" name="password-confirm" class="auth-form__input auth-form__input--password-confirm" required><br><br>
 
-            <input type="submit" value="Sign Up">
+            <input type="submit" value="Sign Up" class="auth-form__submit">
         </form>
 
-        <p>Already have an account? <a href="">Log in</a>.</p>
+        <p class="auth-page__helper-text">Already have an account? <a href="" class="auth-page__link">Log in</a>.</p>
     </main>
 </body>
 </html>

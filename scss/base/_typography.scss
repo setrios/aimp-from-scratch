@@ -1,0 +1,99 @@
+// -----------------------------------------------------------------------------
+// Typography
+// -----------------------------------------------------------------------------
+
+body {
+  font-family: $font-family-primary;
+  font-size: $font-size-base;
+  font-weight: $font-weight-normal;
+  line-height: $line-height-base;
+  color: $color-text;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @extend %heading-base;
+}
+
+h1 {
+  font-size: 2.5rem;
+  
+  @include respond-to(sm) {
+    font-size: 3rem;
+  }
+}
+
+h2 {
+  font-size: 2rem;
+  
+  @include respond-to(sm) {
+    font-size: 2.5rem;
+  }
+}
+
+h3 {
+  font-size: 1.75rem;
+  
+  @include respond-to(sm) {
+    font-size: 2rem;
+  }
+}
+
+h4 {
+  font-size: 1.5rem;
+}
+
+h5 {
+  font-size: 1.25rem;
+}
+
+h6 {
+  font-size: 1rem;
+}
+
+p {
+  margin-bottom: $spacing-md;
+  
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+a {
+  color: $color-primary;
+  @extend %link-hover;
+}
+
+strong,
+b {
+  font-weight: $font-weight-bold;
+}
+
+em,
+i {
+  font-style: italic;
+}
+
+small {
+  font-size: $font-size-small;
+}
+
+code {
+  font-family: $font-family-code;
+  font-size: 0.9em;
+  padding: 2px 6px;
+  background-color: $color-bg-light;
+  border-radius: $border-radius-sm;
+}
+
+blockquote {
+  margin: $spacing-md 0;
+  padding-left: $spacing-md;
+  border-left: 4px solid $color-border;
+  font-style: italic;
+  color: $color-text-light;
+}

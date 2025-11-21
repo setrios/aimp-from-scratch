@@ -1,0 +1,54 @@
+// -----------------------------------------------------------------------------
+// Product Card Component
+// -----------------------------------------------------------------------------
+
+.product-card {
+  @extend %card-base;
+  @include transition(transform, box-shadow);
+  cursor: pointer;
+  
+  &:hover {
+    transform: translateY(-4px);
+    @include box-shadow($shadow-md);
+  }
+  
+  &__image {
+    width: 100%;
+    height: auto;
+    @include border-radius($border-radius-sm);
+    margin-bottom: $spacing-sm;
+  }
+  
+  &__title {
+    font-size: $font-size-large;
+    font-weight: $font-weight-semibold;
+    margin-bottom: $spacing-xs;
+    @include line-clamp(2);
+  }
+  
+  &__description {
+    font-size: $font-size-small;
+    color: $color-text-light;
+    margin-bottom: $spacing-sm;
+    @include line-clamp(3);
+  }
+  
+  &__author {
+    font-size: $font-size-small;
+    color: $color-text-muted;
+    margin-bottom: $spacing-sm;
+    font-style: italic;
+  }
+  
+  &__price {
+    font-size: $font-size-xlarge;
+    font-weight: $font-weight-bold;
+    color: $color-primary;
+    margin: 0;
+  }
+}
+
+.product-card-link {
+  @include link-reset;
+  display: block;
+}

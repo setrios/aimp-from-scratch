@@ -1,0 +1,67 @@
+
+body {
+  background-color: $color-bg;
+  min-height: 100vh;
+}
+
+main {
+  @extend %container;
+  padding-top: $spacing-lg;
+  padding-bottom: $spacing-lg;
+  min-height: calc(100vh - 200px);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid $color-border;
+  margin: $spacing-md 0;
+}
+
+// Form elements
+input,
+textarea,
+select {
+  @extend %input-base;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+label {
+  display: inline-block;
+  margin-bottom: $spacing-xs;
+  font-weight: $font-weight-medium;
+  color: $color-text;
+}
+
+fieldset {
+  border: 1px solid $color-border;
+  border-radius: $border-radius-sm;
+  padding: $spacing-md;
+  margin-bottom: $spacing-md;
+}
+
+legend {
+  padding: 0 $spacing-xs;
+  font-weight: $font-weight-semibold;
+  color: $color-text;
+}
+
+// Selection
+::selection {
+  background-color: rgba($color-primary, 0.2);
+  color: $color-text;
+}
+
+// Focus outline
+:focus-visible {
+  outline: 2px solid $color-primary;
+  outline-offset: 2px;
+}
+
+// Accessibility
+.visually-hidden {
+  @include visually-hidden;
+}

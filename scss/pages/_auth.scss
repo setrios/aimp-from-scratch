@@ -1,0 +1,80 @@
+.auth-page {
+  max-width: 500px;
+  margin: $spacing-xxl auto;
+  padding: $spacing-lg;
+  
+  &__back-link {
+    @include link-reset;
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-xs;
+    color: $color-primary;
+    margin-bottom: $spacing-md;
+    @include transition(color);
+    
+    &:hover {
+      color: darken($color-primary, 15%);
+      
+      &::before {
+        content: "← ";
+      }
+    }
+  }
+  
+  &__title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: $spacing-lg;
+  }
+  
+  &__helper-text {
+    text-align: center;
+    font-size: $font-size-small;
+    color: $color-text-light;
+    margin-top: $spacing-md;
+  }
+  
+  &__link {
+    color: $color-primary;
+    @include transition(color);
+    
+    &:hover {
+      color: darken($color-primary, 15%);
+      text-decoration: underline;
+    }
+  }
+}
+
+// Auth form
+.auth-form {
+  background-color: $color-bg-light;
+  padding: $spacing-lg;
+  @include border-radius($border-radius-md);
+  @include box-shadow($shadow-sm);
+  
+  &__label {
+    display: block;
+    font-weight: $font-weight-semibold;
+    margin-bottom: $spacing-xs;
+    color: $color-text;
+  }
+  
+  &__input {
+    width: 100%;
+    margin-bottom: $spacing-md;
+    
+    &--email,
+    &--password {
+      @extend %input-base;
+    }
+  }
+  
+  &__submit {
+    width: 100%;
+    background-color: $color-primary-dimmed;
+    padding: $spacing-md;
+    font-size: $font-size-base;
+    font-weight: $font-weight-semibold;
+    margin-top: $spacing-sm;
+  }
+}

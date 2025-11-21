@@ -1,0 +1,29 @@
+.author-card {
+  @extend %card-base;
+  text-align: center;
+  
+  &__image {
+    width: 100%;
+    height: auto;
+    @include border-radius($border-radius-md);
+    margin-bottom: $spacing-sm;
+  }
+  
+  &__nickname {
+    font-size: $font-size-large;
+    font-weight: $font-weight-semibold;
+    margin-bottom: $spacing-sm;
+  }
+  
+  &__divider {
+    margin: $spacing-sm 0;
+    border-color: $color-border;
+  }
+  
+  &__bio {
+    font-size: $font-size-small;
+    color: $color-text-light;
+    line-height: 1.6;
+    margin: 0;
+  }
+}
