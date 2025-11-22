@@ -34,8 +34,64 @@ const products = [
         price: "14.99",
         currency: "USD"
     },
-    // more products
+    {
+        name: "Social Media Growth Prompts",
+        description: "A curated set of prompts to boost engagement on all platforms.",
+        author: "Ccc",
+        image: "/images/product_image.png",
+        price: "12.49",
+        currency: "USD"
+    },
+    {
+        name: "E-commerce Product Description Pack",
+        description: "Generate high-converting product descriptions effortlessly.",
+        author: "Ddd",
+        image: "/images/product_image_2.png",
+        price: "11.99",
+        currency: "USD"
+    },
+    {
+        name: "YouTube Content Ideas Bundle",
+        description: "100+ unique video ideas tailored for any niche.",
+        author: "Eee",
+        image: "/images/product_image.png",
+        price: "8.99",
+        currency: "USD"
+    },
+    {
+        name: "Blog Post Starter Kit",
+        description: "Prompts designed to kickstart long-form content writing.",
+        author: "Fff",
+        image: "/images/product_image_2.png",
+        price: "10.50",
+        currency: "USD"
+    },
+    {
+        name: "Brand Identity Prompt Collection",
+        description: "Clarify your brand message with expert-crafted prompts.",
+        author: "Ggg",
+        image: "/images/product_image.png",
+        price: "13.25",
+        currency: "USD"
+    },
+    {
+        name: "Marketing Strategy Prompt Pack",
+        description: "Develop powerful strategies with structured prompts.",
+        author: "Hhh",
+        image: "/images/product_image_2.png",
+        price: "15.75",
+        currency: "USD"
+    },
+    {
+        name: "Personal Development Prompts",
+        description: "Prompts focused on reflection, planning, and motivation.",
+        author: "Iii",
+        image: "/images/product_image.png",
+        price: "7.99",
+        currency: "USD"
+    }
 ];
+
 
 
 app.use(i18n.init);

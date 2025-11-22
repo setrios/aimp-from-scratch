@@ -39,12 +39,12 @@
         }
 
         &--signup {
-            background-color: $color-primary;
-            color: white;
+            background-color: $color-primary-dimmed;
+            border: 1px solid $color-primary;
+            color: $color-primary;
 
             &:hover {
-                background-color: darken($color-primary, 10%);
-                color: white;
+                background-color: darken($color-primary-dimmed, 10%);
             }
         }
     }

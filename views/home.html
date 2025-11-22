@@ -2,32 +2,33 @@
 <main class="home-page">
     <section class="hero">
         <h1 class="hero__title" data-i18n="ai-prompt-marketplace">AI Prompt Marketplace</h1>
-        <img src="/images/seagul.png" alt="seagul" class="hero__image" style="width: 100%;">
+        <!-- <img src="/images/seagul.png" alt="seagul" class="hero__image"> -->
         <a href="/prompt-list" class="hero__cta-link">
             <button class="hero__cta-button" data-i18n="catalog">Catalog</button>
         </a>
-        <h3 class="hero__subtitle" data-i18n="popular-prompts">Popular Prompts</h3>
     </section>
-    <section class="product-grid">
-        <% for (var i = 0; i < products.length; i++) { %>
-            <a href="/prompt" class="product-card-link">
-                <div class="product-card" style="max-width: 304px;">
-                    <img
-                        src="<%= products[i].image %>"
-                        alt="product_image"
-                        class="product-card__image"
-                        style="width: 100%;"
-                    />
-                    <h5 class="product-card__title"><%= products[i].name %></h5>
-                    <p class="product-card__description"><%= products[i].description %></p>
-                    <p class="product-card__author"><%= products[i].author %></p>
-                    <h4 class="product-card__price">$<%= products[i].price %></h4>
-                </div>
+    <section class="home-products">
+        <h3 class="home-products__subtitle" data-i18n="popular-prompts">Popular Prompts</h3>
+        <div class="home-products__grid">
+            <% for (var i = 0; i < products.length; i++) { %>
+                <a href="/prompt" class="product-card-link">
+                    <div class="product-card" style="max-width: 304px;">
+                        <img
+                            src="<%= products[i].image %>"
+                            alt="product_image"
+                            class="product-card__image"
+                        />
+                        <h5 class="product-card__title"><%= products[i].name %></h5>
+                        <p class="product-card__description"><%= products[i].description %></p>
+                        <p class="product-card__author"><%= products[i].author %></p>
+                        <h4 class="product-card__price">$<%= products[i].price %></h4>
+                    </div>
+                </a>
+            <% } %>
+            <a href="/prompt-list" class="home-products__more-link">
+                <button class="home-products__more-button" data-i18n="see-more">See More</button>
             </a>
-        <% } %>
-        <a href="/prompt-list" class="product-grid__more-link">
-            <button class="product-grid__more-button" data-i18n="see-more">See More</button>
-        </a>
+        </div>
     </section>
 </main>
 

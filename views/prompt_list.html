@@ -3,6 +3,10 @@
     <section class="catalog-page__header">
         <h3 class="catalog-page__title" data-i18n="product-list">Product List</h3>
         <p class="catalog-page__breadcrumb">Midjourney > Nature</p>
+
+    </section>
+    <div class="catalog-page__liner">
+        <hr class="catalog-page__divider">
         <label for="sort" class="catalog-page__sort-label" data-i18n="sort-by">Sort by</label>
         <select name="sort_order" id="sort" class="catalog-page__sort-select">
             <option value="popularity" selected>Popularity</option>
@@ -10,10 +14,9 @@
             <option value="lowest_price">Lowest price</option>
             <option value="highest_price">Highest price</option>
         </select>
-    </section>
-    <hr class="catalog-page__divider">
+    </div>
     <section class="catalog-page__content">
-        <aside class="filters col-2">
+        <aside class="filters col-3">
             <h4 class="filters__title" data-i18n="filters">Filters</h4>
             <fieldset class="filters__group">
                 <legend class="filters__group-title">Category 1</legend>
@@ -54,7 +57,7 @@
                 </div>
             </fieldset>
         </aside>
-        <div class="product-grid col-8">
+        <div class="product-grid col-7">
             <% for (var i = 0; i < products.length; i++) { %>
                 <a href="/prompt" class="product-card-link">
                     <div class="product-card" style="max-width: 304px;">

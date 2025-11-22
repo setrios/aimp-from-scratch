@@ -23,18 +23,4 @@
       box-shadow: 0 0 0 3px $color-primary-dimmed;
     }
   }
-
-  &__submit {
-    width: 100%;
-    padding: $spacing-md;
-    background-color: $color-primary;
-    color: white;
-    border-radius: $radius-md;
-    font-weight: bold;
-    margin-top: $spacing-md;
-
-    &:hover {
-      background-color: darken($color-primary, 5%);
-    }
-  }
 }

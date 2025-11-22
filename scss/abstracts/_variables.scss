@@ -7,8 +7,9 @@ $color-danger: #E62727;
 $color-warning: #ff9807;
 $color-info: #171fb8;
 
-$color-text: #000000;
+$color-text: #000000;   
 $color-text-light: #7B7B7B;
+$color-text-dark: #464545;
 $color-text-muted: #999999;
 
 $color-bg: #ffffff;
@@ -19,7 +20,8 @@ $color-border: #DFDEDC;
 $color-border-dark: #464545;
 
 // Typography
-$font-family-base: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+$font-family-base: 'Noto Serif', Arial, serif;
+$font-family-header: 'Montserrat', Arial, sans-serif;
 $font-size-base: 16px;
 
 // Spacing

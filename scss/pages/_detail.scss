@@ -23,6 +23,10 @@
 .reviews {
     margin-top: $spacing-xxl;
 
+    &__title {
+        margin: auto;
+    }
+
     &__header {
         @include flex-between;
         margin-bottom: $spacing-lg;

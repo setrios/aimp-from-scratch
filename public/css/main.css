@@ -19,7 +19,7 @@ ul {
 }
 
 body {
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: "Noto Serif", Arial, serif;
   font-size: 16px;
   color: #000000;
   line-height: 1.5;
@@ -164,12 +164,12 @@ main {
   border-radius: 4px;
 }
 .header__link--signup {
-  background-color: #00ACAC;
-  color: white;
+  background-color: #DEF3F3;
+  border: 1px solid #00ACAC;
+  color: #00ACAC;
 }
 .header__link--signup:hover {
-  background-color: #007979;
-  color: white;
+  background-color: rgb(184.6, 229.4, 229.4);
 }
 
 .footer {
@@ -191,41 +191,68 @@ main {
   text-decoration: underline;
 }
 
-button, .auth-form__submit, .sell-form__submit {
+button {
   cursor: pointer;
-  border: none;
+  border: 1px solid #DFDEDC;
   font-family: inherit;
   transition: all 0.2s ease;
 }
 
 .hero__cta-button,
-.prompt-detail__cta-button,
-.reviews__add-button,
-.product-grid__more-button {
-  background-color: #00ACAC;
-  color: white;
+.prompt-detail__cta-button {
+  background-color: #DEF3F3;
+  border: 1px solid #00ACAC;
+  color: #00ACAC;
   padding: 16px 32px;
   border-radius: 8px;
   font-size: 1.1rem;
   font-weight: 600;
 }
 .hero__cta-button:hover,
-.prompt-detail__cta-button:hover,
-.reviews__add-button:hover,
-.product-grid__more-button:hover {
-  background-color: rgb(0, 146.5, 146.5);
-  transform: translateY(-2px);
+.prompt-detail__cta-button:hover {
+  background-color: rgb(203.3, 236.2, 236.2);
+}
+
+.auth-form__submit,
+.sell-form__submit {
+  width: 100%;
+  background-color: #DEF3F3;
+  border: 1px solid #00ACAC;
+  color: #00ACAC;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 16px;
+}
+.auth-form__submit:hover,
+.sell-form__submit:hover {
+  background-color: rgb(203.3, 236.2, 236.2);
 }
 
 .prompt-detail__tag {
-  background-color: #DEF3F3;
-  color: #00ACAC;
+  color: #464545;
+  background-color: #f8f9fa;
   padding: 8px 16px;
-  border-radius: 20px;
+  border-radius: 4px;
   font-size: 0.9rem;
 }
 .prompt-detail__tag:hover {
-  background-color: rgb(203.3, 236.2, 236.2);
+  background-color: rgb(233.125, 236.25, 239.375);
+}
+
+.reviews__add-button,
+.home-products__more-button {
+  color: #464545;
+  background-color: #f8f9fa;
+  border: 1px solid #464545;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 1.1rem;
+}
+.reviews__add-button:hover,
+.home-products__more-button:hover {
+  background-color: rgb(233.125, 236.25, 239.375);
 }
 
 .auth-form, .sell-form {
@@ -251,26 +278,20 @@ button, .auth-form__submit, .sell-form__submit {
   border-color: #00ACAC;
   box-shadow: 0 0 0 3px #DEF3F3;
 }
-.auth-form__submit, .sell-form__submit {
-  width: 100%;
-  padding: 16px;
-  background-color: #00ACAC;
-  color: white;
-  border-radius: 8px;
-  font-weight: bold;
-  margin-top: 16px;
-}
-.auth-form__submit:hover, .sell-form__submit:hover {
-  background-color: rgb(0, 146.5, 146.5);
-}
 
 .hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
   text-align: center;
+  min-height: 60vh;
   margin-bottom: 64px;
 }
 .hero__title {
-  font-size: 2.5rem;
-  color: #00ACAC;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 5rem;
+  color: #000000;
 }
 .hero__image {
   max-height: 400px;
@@ -278,20 +299,24 @@ button, .auth-form__submit, .sell-form__submit {
   border-radius: 8px;
   margin: 24px 0;
 }
-.hero__subtitle {
+
+.home-products {
+  text-align: center;
+}
+.home-products__subtitle {
   margin-top: 32px;
   text-transform: uppercase;
   letter-spacing: 1px;
   color: #7B7B7B;
 }
-
-.product-grid {
+.home-products__grid {
+  text-align: left;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 24px;
   margin-bottom: 32px;
 }
-.product-grid__more-link {
+.home-products__more-link {
   grid-column: 1/-1;
   text-align: center;
 }
@@ -313,6 +338,7 @@ button, .auth-form__submit, .sell-form__submit {
 }
 .auth-page__helper-text {
   margin-top: 16px;
+  margin-bottom: 0;
   font-size: 0.9rem;
 }
 .auth-page__helper-text .auth-page__link {
@@ -320,12 +346,18 @@ button, .auth-form__submit, .sell-form__submit {
 }
 
 .catalog-page__header {
-  margin-bottom: 32px;
+  margin-bottom: 8px;
+}
+.catalog-page__liner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
 }
 .catalog-page__divider {
-  border: 0;
+  flex-grow: 1;
+  margin: 0 24px 0 0;
   border-top: 1px solid #DFDEDC;
-  margin-bottom: 32px;
 }
 .catalog-page__breadcrumb {
   color: #999999;
@@ -337,6 +369,11 @@ button, .auth-form__submit, .sell-form__submit {
   border-radius: 4px;
 }
 
+.filters {
+  border: 1px solid #DFDEDC;
+  border-radius: 8px;
+  padding: 16px;
+}
 .filters__group {
   border: none;
   margin-bottom: 24px;
@@ -349,6 +386,15 @@ button, .auth-form__submit, .sell-form__submit {
   display: flex;
   justify-content: space-between;
   margin-bottom: 5px;
+}
+
+.product-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 32px;
+  margin: 0 auto 32px;
+  place-items: center;
 }
 
 .prompt-detail__picture img {
@@ -371,6 +417,9 @@ button, .auth-form__submit, .sell-form__submit {
 .reviews {
   margin-top: 64px;
 }
+.reviews__title {
+  margin: auto;
+}
 .reviews__header {
   display: flex;
   justify-content: space-between;
@@ -381,6 +430,22 @@ button, .auth-form__submit, .sell-form__submit {
   flex-grow: 1;
   margin: 0 24px;
   border-top: 1px solid #DFDEDC;
+}
+
+.sell-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+.sell-page__back-link {
+  align-self: flex-start;
+  color: #999999;
+  margin-bottom: 24px;
+}
+.sell-page__title {
+  margin-bottom: 32px;
 }
 
 /*# sourceMappingURL=main.css.map */
