@@ -75,7 +75,7 @@
 @include media(tablet) {
     .cart-page {
         &__items {
-            flex: 1 1 100%; // Force items to full width
+            flex: 1 1 100%;
         }
     }
 
@@ -84,7 +84,7 @@
 @include media(mobile) {
     .cart-page {
         &__items {
-            flex: 1 1 100%; // Force items to full width
+            flex: 1 1 100%;
             max-width: 100%;
         }
     }
@@ -103,8 +103,8 @@
         }
     }
     .cart-summary {
-        flex: 1 1 100%; // Override the fixed 350px
+        flex: 1 1 100%;
         min-width: 300px;
-        max-width: 100%; // Ensure it can expand
+        max-width: 100%;
     }
 }

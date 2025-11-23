@@ -1,17 +1,21 @@
 body {
-  font-family: $font-family-base;
-  font-size: $font-size-base;
-  color: $color-text;
-  line-height: 1.5;
-  background-color: $color-bg;
+	font-family: $font-family-base;
+	font-size: $font-size-base;
+	color: $color-text;
+	line-height: 1.5;
+	background-color: $color-bg;
 }
 
-h1, h2, h3, h4, h5 {
-  margin-bottom: $spacing-md;
-  font-weight: 700;
+h1,
+h2,
+h3,
+h4,
+h5 {
+	margin-bottom: $spacing-md;
+	font-weight: 700;
 }
 
 p {
-  margin-bottom: $spacing-md;
-  color: $color-text-light;
+	margin-bottom: $spacing-md;
+	color: $color-text-light;
 }

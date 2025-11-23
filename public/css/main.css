@@ -161,11 +161,6 @@ main {
   height: 40px;
   flex-shrink: 0;
 }
-.header {
-  /* -------------------------
-     SEARCH BAR ADAPTIVE WIDTH
-  --------------------------*/
-}
 .header__search {
   flex: 1 1 auto;
   max-width: 500px;
@@ -179,16 +174,10 @@ main {
   outline: none;
   border-color: #00ACAC;
 }
-.header__search {
-  /* TABLET (move below logo) */
-}
 @media (max-width: 992px) {
   .header__search {
     max-width: 350px;
   }
-}
-.header__search {
-  /* MOBILE (full width) */
 }
 @media (max-width: 768px) {
   .header__search {
@@ -262,9 +251,6 @@ main {
 .mobile-menu a {
   font-size: 18px;
   font-weight: 500;
-}
-.mobile-menu {
-  /* Visible state */
 }
 .mobile-menu.open {
   display: flex;
@@ -469,17 +455,21 @@ button {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
-.auth-form, .sell-form {
+.auth-form,
+.sell-form {
   width: 100%;
   max-width: 400px;
   margin: 0 auto;
 }
-.auth-form__label, .sell-form__label {
+.auth-form__label,
+.sell-form__label {
   font-weight: 600;
   font-size: 0.9rem;
   color: #7B7B7B;
 }
-.auth-form__input, .auth-form__textarea, .sell-form__input, .sell-form__textarea {
+.auth-form__input, .auth-form__textarea,
+.sell-form__input,
+.sell-form__textarea {
   width: 100%;
   padding: 16px;
   margin-top: 8px;
@@ -487,7 +477,9 @@ button {
   border-radius: 8px;
   font-family: inherit;
 }
-.auth-form__input:focus, .auth-form__textarea:focus, .sell-form__input:focus, .sell-form__textarea:focus {
+.auth-form__input:focus, .auth-form__textarea:focus,
+.sell-form__input:focus,
+.sell-form__textarea:focus {
   outline: none;
   border-color: #00ACAC;
   box-shadow: 0 0 0 3px #DEF3F3;
@@ -720,6 +712,29 @@ button {
   margin: 0;
 }
 
+@media (max-width: 768px) {
+  .prompt-detail__starter .prompt-detail__image-wrapper {
+    order: -1;
+  }
+  .prompt-detail__starter .prompt-detail__info {
+    order: 0;
+  }
+  .prompt-detail__starter .col-6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .prompt-detail__description .prompt-detail__description-content {
+    order: -1;
+  }
+  .prompt-detail__description .prompt-detail__author-wrapper {
+    order: 0;
+  }
+  .prompt-detail__description .col-7,
+  .prompt-detail__description .col-5 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
 .sell-page {
   display: flex;
   flex-direction: column;

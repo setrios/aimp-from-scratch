@@ -6,20 +6,18 @@
     position: sticky;
     top: 0;
     z-index: 100;
-    flex-wrap: nowrap; // <-- ALWAYS 1 ROW, no wrapping
+    flex-wrap: nowrap;
 
     &__logo-img {
         height: 40px;
-        flex-shrink: 0; // <-- prevent shrinking logo
+        flex-shrink: 0;
     }
 
-    /* -------------------------
-       SEARCH BAR ADAPTIVE WIDTH
-    --------------------------*/
+
     &__search {
-        flex: 1 1 auto;     // grow & shrink
-        max-width: 500px;       // default desktop
-        min-width: 80px;       // shrink before logo shrinks
+        flex: 1 1 auto;     
+        max-width: 500px;
+        min-width: 80px;
         margin: 0 $spacing-md;
 
         padding: $spacing-sm $spacing-md;
@@ -31,12 +29,10 @@
             border-color: $color-primary;
         }
 
-        /* TABLET (move below logo) */
         @include media(tablet) {
             max-width: 350px;
         }
 
-        /* MOBILE (full width) */
         @include media(mobile) {
             max-width: 200px;
         }
@@ -49,7 +45,7 @@
         gap: $spacing-md;
 
         @include media(mobile) {
-            display: none; // replaced by hamburger
+            display: none;
         }
     }
 
@@ -122,12 +118,11 @@
         font-weight: 500;
     }
 
-    /* Visible state */
     &.open {
         display: flex;
     }
 
     @include media(desktop) {
-        display: none; // desktop menu never shows
+        display: none;
     }
 }

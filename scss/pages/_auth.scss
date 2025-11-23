@@ -1,27 +1,27 @@
 .auth-page {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 60vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 60vh;
 
-  &__back-link {
-    align-self: flex-start;
-    color: $color-text-muted;
-    margin-bottom: $spacing-lg;
-  }
+	&__back-link {
+		align-self: flex-start;
+		color: $color-text-muted;
+		margin-bottom: $spacing-lg;
+	}
 
-  &__title {
-    margin-bottom: $spacing-xl;
-  }
+	&__title {
+		margin-bottom: $spacing-xl;
+	}
 
-  &__helper-text {
-    margin-top: $spacing-md;
-    margin-bottom: 0;
-    font-size: 0.9rem;
-    
-    .auth-page__link {
-      color: $color-primary;
-    }
-  }
+	&__helper-text {
+		margin-top: $spacing-md;
+		margin-bottom: 0;
+		font-size: 0.9rem;
+
+		.auth-page__link {
+			color: $color-primary;
+		}
+	}
 }
