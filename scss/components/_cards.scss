@@ -34,7 +34,7 @@
         padding: 0 $spacing-md;
         color: $color-primary;
         font-size: 1.2rem;
-        margin-top: auto; // Pushes to bottom
+        margin-top: auto;
     }
 
     @include hover-shadow();
