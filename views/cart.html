@@ -1,15 +1,15 @@
 <%- include('head.html') %>
 <main class="cart-page">
     <h3 class="cart-page__title" data-i18n="shopping-cart-items"></h3>
-    <section class="cart-page__items col-5">
+    <section class="cart-page__items col-8">
         <% for (var i = 0; i < 4; i++) { %>
-            <div class="cart-item" style="max-width: 789px;">
-                <img src="images/product_image.png" alt="product_image" class="cart-item__image" style="width: 310px;">
+            <div class="cart-item">
+                <img src="images/product_image.png" alt="product_image" class="cart-item__image">
                 <div class="cart-item__content">
                     <div class="cart-item__info">
                         <h5 class="cart-item__title">Prompt for something</h5>
                         <p class="cart-item__author">Author</p>
-                        <a href="" class="cart-item__delete" data-i18n="delete"></a>
+                        <a href="" class="cart-item__delete" data-i18n="delete">delete</a>
                     </div>
                     <div class="cart-item__price-wrapper">
                         <h4 class="cart-item__price">9.99$</h4>
@@ -18,11 +18,21 @@
             </div>
         <% } %>
     </section>
-    <section class="cart-summary col-3">
+    <section class="cart-summary col-4">
         <h4 class="cart-summary__title" data-i18n="checkout"></h4>
-        <h5 class="cart-summary__subtotal"><span data-i18n="subtotal"></span>: 99.9$</h5>
-        <h5 class="cart-summary__discount"><span data-i18n="discount"></span>: -9.9$</h5>
-        <h4 class="cart-summary__total"><span data-i18n="total"></span>: 90.0$</h4>
+        <h5 class="cart-summary__subtotal">
+            <span data-i18n="subtotal"></span>
+            <span>99.9$</span>
+        </h5>
+        <h5 class="cart-summary__discount">
+            <span data-i18n="discount"></span>
+            <span>-9.9$</span>
+        </h5>
+        <h4 class="cart-summary__total">
+            <span data-i18n="total"></span>
+            <span>90.0$</span>
+        </h4>
+        <button class="cart-summary__submit">Submit order</button>
     </section>
 </main>
 <%- include('foot.html') %>

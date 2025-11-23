@@ -10,13 +10,17 @@
 
     &__divider {
         flex-grow: 1;
-        margin: 0 $spacing-lg 0 0;
+        // margin: 0 $spacing-lg 0 0;
         border-top: 1px solid $color-border;
     }
 
     &__breadcrumb {
         color: $color-text-muted;
         font-size: 0.9rem;
+    }
+
+    &__sort-label {
+        margin: 0 $spacing-lg;
     }
 
     &__sort-select {
@@ -52,8 +56,7 @@
 .product-grid {
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
     gap: $spacing-xl;
-    margin: 0 auto $spacing-xl;
-    place-items: center;
+    place-items: start; 
 }

@@ -6,10 +6,7 @@ main {
     min-height: 80vh;
 }
 
-// Simple Grid System for col-* classes found in HTML
-[class*="col-"] {
-    width: 100%;
-}
+
 
 // Parent wrappers that hold columns needs to be flex
 .catalog-page__content,
@@ -22,22 +19,44 @@ main {
     flex-wrap: wrap;
 }
 
+@include media(desktop) {
+    .col-6 { max-width: 50%; flex-basis: 50%; }
+}
+
+@include media(tablet) {
+    .col-4,
+    .col-3 {
+        max-width: 50%;
+        flex-basis: 50%;
+    }
+}
+
+
+@include media(mobile) {
+    .col-2,
+    .col-3,
+    .col-4,
+    .col-5,
+    .col-6,
+    .col-8,
+    .col-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+/* --- UTIL CLASSES -- */
+
+// Simple Grid System for col-* classes found in HTML
+// matches any HTML element whose class contains col- anywhere in its name.
+[class*="col-"] {
+    width: 100%;
+}
+
 // Grid generator (12 column system)
 @for $i from 1 through 12 {
     .col-#{$i} {
         flex: 0 0 calc((100% / 12) * #{$i} - #{$spacing-lg}); // Subtract gap
         max-width: calc((100% / 12) * #{$i} - #{$spacing-lg});
-    }
-}
-
-@include mobile {
-
-    .col-2,
-    .col-3,
-    .col-4,
-    .col-5,
-    .col-8 {
-        flex: 0 0 100%;
-        max-width: 100%;
     }
 }

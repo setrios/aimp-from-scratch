@@ -60,12 +60,11 @@
         <div class="product-grid col-7">
             <% for (var i = 0; i < products.length; i++) { %>
                 <a href="/prompt" class="product-card-link">
-                    <div class="product-card" style="max-width: 304px;">
+                    <div class="product-card">
                         <img
                             src="<%= products[i].image %>"
                             alt="product_image"
                             class="product-card__image"
-                            style="width: 100%;"
                         />
                         <h5 class="product-card__title"><%= products[i].name %></h5>
                         <p class="product-card__description"><%= products[i].description %></p>

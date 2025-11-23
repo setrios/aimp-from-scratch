@@ -41,8 +41,8 @@
             </p>
         </div>
         <div class="prompt-detail__author-wrapper col-3">
-            <div class="author-card" style="max-width: 304px;">
-                <img src="images/user.png" alt="product_image" class="author-card__image" style="width: 100%;">
+            <div class="author-card">
+                <img src="images/user.png" alt="product_image" class="author-card__image">
                 <h5 class="author-card__nickname">authornickname</h5>
                 <hr class="author-card__divider">
                 <p class="author-card__bio">
@@ -58,12 +58,11 @@
         <div class="similar-prompts__grid">
             <% for (var i = 0; i < products.length; i++) { %>
                 <a href="/prompt" class="product-card-link">
-                    <div class="product-card" style="max-width: 304px;">
+                    <div class="product-card">
                         <img
                             src="<%= products[i].image %>"
                             alt="product_image"
                             class="product-card__image"
-                            style="width: 100%;"
                         />
                         <h5 class="product-card__title"><%= products[i].name %></h5>
                         <p class="product-card__description"><%= products[i].description %></p>
@@ -87,7 +86,7 @@
                 <a href="" class="review-card-link">
                     <div class="review-card">
                         <div class="review-card__header">
-                            <img src="images/user.png" alt="product_image" class="review-card__avatar" style="width: 40px;">
+                            <img src="images/user.png" alt="product_image" class="review-card__avatar">
                             <h5 class="review-card__nickname">nickname</h5>
                         </div>
                         <hr class="review-card__divider">

@@ -10,8 +10,33 @@
     align-items: center;
 }
 
-@mixin mobile {
-    @media (max-width: 768px) {
-        @content;
+@mixin media($size) {
+    @if $size ==desktop {
+        @media (max-width: #{$bp-desktop}) {
+            @content;
+        }
+    }
+
+    @else if $size ==tablet {
+        @media (max-width: #{$bp-tablet}) {
+            @content;
+        }
+    }
+
+    @else if $size ==mobile {
+        @media (max-width: #{$bp-mobile}) {
+            @content;
+        }
+    }
+}
+
+/*--- ANIMATIONS ---*/
+
+@mixin hover-lift($distance: 5px, $shadow: 0 10px 20px rgba(0, 0, 0, 0.05), $duration: 0.2s) {
+    transition: transform $duration, box-shadow $duration;
+
+    &:hover {
+        transform: translateY(-#{$distance});
+        box-shadow: $shadow;
     }
 }
