@@ -22,7 +22,7 @@ const products = [
         name: "Prompt for something",
         description: "Doing something interesting unique and special",
         author: "Aaa",
-        image: "/images/product_image.png",
+        image: "/images/product_image.webp",
         price: "9.99",
         currency: "USD"
     },
@@ -30,7 +30,7 @@ const products = [
         name: "Creative AI Prompt Pack",
         description: "Boost creativity with 50 high-quality AI prompts.",
         author: "Bbb",
-        image: "/images/product_image_2.png",
+        image: "/images/product_image_2.webp",
         price: "14.99",
         currency: "USD"
     },
@@ -38,7 +38,7 @@ const products = [
         name: "Social Media Growth Prompts",
         description: "A curated set of prompts to boost engagement on all platforms.",
         author: "Ccc",
-        image: "/images/product_image.png",
+        image: "/images/product_image.webp",
         price: "12.49",
         currency: "USD"
     },
@@ -46,7 +46,7 @@ const products = [
         name: "E-commerce Product Description Pack",
         description: "Generate high-converting product descriptions effortlessly.",
         author: "Ddd",
-        image: "/images/product_image_2.png",
+        image: "/images/product_image_2.webp",
         price: "11.99",
         currency: "USD"
     },
@@ -54,7 +54,7 @@ const products = [
         name: "YouTube Content Ideas Bundle",
         description: "100+ unique video ideas tailored for any niche.",
         author: "Eee",
-        image: "/images/product_image.png",
+        image: "/images/product_image.webp",
         price: "8.99",
         currency: "USD"
     },
@@ -62,7 +62,7 @@ const products = [
         name: "Blog Post Starter Kit",
         description: "Prompts designed to kickstart long-form content writing.",
         author: "Fff",
-        image: "/images/product_image_2.png",
+        image: "/images/product_image_2.webp",
         price: "10.50",
         currency: "USD"
     },
@@ -70,7 +70,7 @@ const products = [
         name: "Brand Identity Prompt Collection",
         description: "Clarify your brand message with expert-crafted prompts.",
         author: "Ggg",
-        image: "/images/product_image.png",
+        image: "/images/product_image.webp",
         price: "13.25",
         currency: "USD"
     },
@@ -78,7 +78,7 @@ const products = [
         name: "Marketing Strategy Prompt Pack",
         description: "Develop powerful strategies with structured prompts.",
         author: "Hhh",
-        image: "/images/product_image_2.png",
+        image: "/images/product_image_2.webp",
         price: "15.75",
         currency: "USD"
     },
@@ -86,7 +86,7 @@ const products = [
         name: "Personal Development Prompts",
         description: "Prompts focused on reflection, planning, and motivation.",
         author: "Iii",
-        image: "/images/product_image.png",
+        image: "/images/product_image.webp",
         price: "7.99",
         currency: "USD"
     }

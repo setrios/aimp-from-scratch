@@ -1,0 +1,37 @@
+// Print Styles - used when trying to print the page
+@media print {
+    // Hide header and footer
+    .header,
+    .footer,
+    footer {
+        display: none !important;
+    }
+
+    // hide buttons and interactive elements
+    button,
+    .hero__cta-button,
+    .home-products__more-button,
+    .prompt-detail__cta-button,
+    .cart-summary__submit,
+    .reviews__add-button {
+        display: none !important;
+    }
+
+    // set backgrouns for print
+    * {
+        background: white !important;
+        color: black !important;
+        box-shadow: none !important;
+    }
+
+    // highlight links
+    a {
+        text-decoration: underline;
+    }
+
+    a[href]:after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+        color: #666;
+    }
+}

@@ -1,0 +1,55 @@
+
+
+@mixin hover-shadow($distance: 5px, $shadow: 0 10px 30px rgba(0, 0, 0, 0.1), $duration: 0.2s) {
+    transition: transform $duration, box-shadow $duration;
+
+    &:hover {
+        box-shadow: $shadow;
+    }
+}
+
+
+@mixin click-animation {
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+    
+    &:active {
+        transform: scale(0.95);
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+// Apply animations
+
+.mobile-menu.open {
+    animation: slideDown 0.3s ease-out;
+}
+
+.home-page,
+.catalog-page,
+.prompt-detail,
+.cart-page {
+    animation: fadeIn 0.4s ease-out;
+}

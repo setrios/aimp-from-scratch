@@ -1,0 +1,7 @@
+
+@function rem($pixels, $base: 16) {
+    @return #{$pixels / $base}rem;
+}
+
+// font-size: rem(24); // 1.5rem
+// margin-bottom: rem(48); // 3rem

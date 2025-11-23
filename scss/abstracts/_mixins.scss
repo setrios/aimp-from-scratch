@@ -29,13 +29,3 @@
         }
     }
 }
-
-/*--- ANIMATIONS ---*/
-
-@mixin hover-lift($distance: 5px, $shadow: 0 10px 30px rgba(0, 0, 0, 0.1), $duration: 0.2s) {
-    transition: transform $duration, box-shadow $duration;
-
-    &:hover {
-        box-shadow: $shadow;
-    }
-}
