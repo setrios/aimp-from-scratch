@@ -35,6 +35,8 @@
     border-radius: $radius-md;
     padding: $spacing-md;
 
+    min-width: 110px;
+
 
     &__group {
         border: none;
@@ -56,7 +58,7 @@
 .product-grid {
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: $spacing-xl;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: $spacing-lg;
     place-items: start; 
 }

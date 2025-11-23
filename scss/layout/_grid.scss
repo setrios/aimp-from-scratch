@@ -6,8 +6,6 @@ main {
     min-height: 80vh;
 }
 
-
-
 // Parent wrappers that hold columns needs to be flex
 .catalog-page__content,
 .prompt-detail__starter,
@@ -24,13 +22,13 @@ main {
 }
 
 @include media(tablet) {
-    .col-4,
-    .col-3 {
-        max-width: 50%;
-        flex-basis: 50%;
+    .col-4, 
+    .col-3, 
+    .col-8 {
+        max-width: 100%;
+        flex-basis: 100%;
     }
 }
-
 
 @include media(mobile) {
     .col-2,
@@ -56,7 +54,7 @@ main {
 // Grid generator (12 column system)
 @for $i from 1 through 12 {
     .col-#{$i} {
-        flex: 0 0 calc((100% / 12) * #{$i} - #{$spacing-lg}); // Subtract gap
+        flex: 0 0 calc((100% / 12) * #{$i} - #{$spacing-lg}); // Subtract gap | gutter
         max-width: calc((100% / 12) * #{$i} - #{$spacing-lg});
     }
 }

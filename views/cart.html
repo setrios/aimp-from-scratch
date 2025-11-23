@@ -3,19 +3,21 @@
     <h3 class="cart-page__title" data-i18n="shopping-cart-items"></h3>
     <section class="cart-page__items col-8">
         <% for (var i = 0; i < 4; i++) { %>
-            <div class="cart-item">
-                <img src="images/product_image.png" alt="product_image" class="cart-item__image">
-                <div class="cart-item__content">
-                    <div class="cart-item__info">
-                        <h5 class="cart-item__title">Prompt for something</h5>
-                        <p class="cart-item__author">Author</p>
-                        <a href="" class="cart-item__delete" data-i18n="delete">delete</a>
-                    </div>
-                    <div class="cart-item__price-wrapper">
-                        <h4 class="cart-item__price">9.99$</h4>
+            <a href="/prompt" class="product-card-link">
+                <div class="cart-item">
+                    <img src="images/product_image.png" alt="product_image" class="cart-item__image">
+                    <div class="cart-item__content">
+                        <div class="cart-item__info">
+                            <h5 class="cart-item__title">Prompt for something</h5>
+                            <p class="cart-item__author">Author</p>
+                            <button class="cart-item__delete" data-i18n="delete"></button>
+                        </div>
+                        <div class="cart-item__price-wrapper">
+                            <h4 class="cart-item__price">9.99$</h4>
+                        </div>
                     </div>
                 </div>
-            </div>
+            </a>
         <% } %>
     </section>
     <section class="cart-summary col-4">

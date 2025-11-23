@@ -6,25 +6,54 @@
     position: sticky;
     top: 0;
     z-index: 100;
+    flex-wrap: nowrap; // <-- ALWAYS 1 ROW, no wrapping
 
     &__logo-img {
         height: 40px;
+        flex-shrink: 0; // <-- prevent shrinking logo
     }
 
+    /* -------------------------
+       SEARCH BAR ADAPTIVE WIDTH
+    --------------------------*/
     &__search {
+        flex: 1 1 auto;     // grow & shrink
+        max-width: 500px;       // default desktop
+        min-width: 80px;       // shrink before logo shrinks
+        margin: 0 $spacing-md;
+
         padding: $spacing-sm $spacing-md;
         border: 1px solid $color-border;
         border-radius: $radius-md;
-        width: 500px;
 
         &:focus {
             outline: none;
             border-color: $color-primary;
         }
+
+        /* TABLET (move below logo) */
+        @include media(tablet) {
+            max-width: 350px;
+        }
+
+        /* MOBILE (full width) */
+        @include media(mobile) {
+            max-width: 200px;
+        }
+    }
+
+
+    &__links {
+        display: flex;
+        align-items: center;
+        gap: $spacing-md;
+
+        @include media(mobile) {
+            display: none; // replaced by hamburger
+        }
     }
 
     &__link {
-        margin-left: $spacing-md;
         font-weight: 500;
         transition: color 0.2s;
 
@@ -39,7 +68,6 @@
 
             &:hover {
                 background-color: darken($color-primary-dimmed, 10%);
-                // border: 1px solid $color-primary;
             }
         }
 
@@ -58,5 +86,48 @@
                 background-color: darken($color-primary-dimmed, 10%);
             }
         }
+    }
+
+    &__hamburger {
+        display: none;
+        cursor: pointer;
+        flex-shrink: 0;
+
+        @include media(mobile) {
+            display: block;
+        }
+
+        span {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background: black;
+            margin: 4px 0;
+            border-radius: 2px;
+        }
+    }
+}
+
+
+.mobile-menu {
+    display: none;
+    flex-direction: column;
+    background: $color-bg;
+    border-top: 1px solid $color-border;
+    padding: $spacing-md;
+    gap: $spacing-md;
+
+    a {
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    /* Visible state */
+    &.open {
+        display: flex;
+    }
+
+    @include media(desktop) {
+        display: none; // desktop menu never shows
     }
 }

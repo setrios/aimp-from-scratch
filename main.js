@@ -111,12 +111,12 @@ app.use('/locales', express.static(path.join(__dirname, 'locales'))); // also lo
 app.get('/', (req, res) =>
 {
     res.render('home', {products});
-});
+})
 
 app.get('/prompt', (req, res) =>
 {
     const context = {};
-    res.render('prompt_detail', {products});
+    res.render('prompt_detail', {products: products.slice(0, 4)});
 });
 
 app.get('/prompt-list', (req, res) =>

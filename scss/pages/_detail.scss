@@ -9,19 +9,38 @@
         margin: 0 $spacing-sm $spacing-sm 0;
     }
 
+    &__starter {
+        margin-bottom: $spacing-xxl;
+    }
+
     &__price {
         font-size: 2rem;
         color: $color-primary;
         margin: $spacing-lg 0;
     }
 
+    &__description {
+        margin-bottom: $spacing-xxl;
+    }
+
     &__description-content {
         line-height: 1.8;
     }
+
+    &__author-wrapper {
+	    border: 1px solid $color-border;
+        border-radius: $radius-md;
+        padding: $spacing-md;
+        height: auto;
+        align-self: flex-start;
+    }
+}
+
+.similar-prompts {
+    margin-bottom: $spacing-xxl;
 }
 
 .reviews {
-    margin-top: $spacing-xxl;
 
     &__title {
         margin: auto;
@@ -36,5 +55,74 @@
         flex-grow: 1;
         margin: 0 $spacing-lg;
         border-top: 1px solid $color-border;
+    }
+}
+
+.author-card {
+    &__avatar {
+        max-height: 100px;
+        object-fit: cover;
+        display: inline-block;
+        vertical-align: middle;
+    }
+
+    &__nickname {
+        display: inline-block;
+        vertical-align: middle;
+        margin-left: $spacing-md;
+        margin: 0; // reset default heading margins so it aligns with image
+    }
+
+    &__divider {
+        display: block;
+        margin: $spacing-md 0;
+        border: 0;
+        border-top: 1px solid $color-border;
+    }
+
+    &__bio {
+        margin-top: $spacing-sm;
+    }
+}
+
+.similar-prompts {
+    &__grid {
+        text-align: left;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: $spacing-lg;
+        margin-bottom: $spacing-xl;
+    }
+}
+
+.review-card {
+    margin-top: $spacing-lg;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    padding: $spacing-md;
+
+    &__avatar {
+        max-height: 50px;
+        object-fit: cover;
+        display: inline-block;
+        vertical-align: middle;
+    }
+
+    &__nickname {
+        display: inline-block;
+        vertical-align: middle;
+        margin-left: $spacing-md;
+        margin: 0;
+    }
+
+    &__divider {
+        display: block;
+        margin: $spacing-md 0;
+        border: 0;
+        border-top: 1px solid $color-border;
+    }
+
+    &__text {
+        margin: 0;
     }
 }
