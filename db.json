@@ -7,7 +7,7 @@
       "promptText": "",
       "author": "Aaa",
       "image": "/images/product_image.webp",
-      "price": "9.99",
+      "price": 9.99,
       "currency": "USD",
       "ratings": []
     },
@@ -18,7 +18,7 @@
       "promptText": "",
       "author": "Bbb",
       "image": "/images/product_image_2.webp",
-      "price": "14.99",
+      "price": 14.99,
       "currency": "USD",
       "ratings": [
         3,
@@ -68,7 +68,7 @@
       "promptText": "",
       "author": "Ccc",
       "image": "/images/product_image.webp",
-      "price": "12.49",
+      "price": 12.49,
       "currency": "USD",
       "ratings": [
         2
@@ -81,7 +81,7 @@
       "promptText": "",
       "author": "Ddd",
       "image": "/images/product_image_2.webp",
-      "price": "11.99",
+      "price": 11.99,
       "currency": "USD",
       "ratings": []
     },
@@ -92,7 +92,7 @@
       "promptText": "",
       "author": "Eee",
       "image": "/images/product_image.webp",
-      "price": "8.99",
+      "price": 8.99,
       "currency": "USD",
       "ratings": []
     },
@@ -103,7 +103,7 @@
       "promptText": "",
       "author": "Fff",
       "image": "/images/product_image_2.webp",
-      "price": "10.50",
+      "price": 10.5,
       "currency": "USD",
       "ratings": []
     },
@@ -114,7 +114,7 @@
       "promptText": "",
       "author": "Ggg",
       "image": "/images/product_image.webp",
-      "price": "13.25",
+      "price": 13.25,
       "currency": "USD",
       "ratings": []
     },
@@ -125,7 +125,7 @@
       "promptText": "",
       "author": "Hhh",
       "image": "/images/product_image_2.webp",
-      "price": "15.75",
+      "price": 15.75,
       "currency": "USD",
       "ratings": []
     },
@@ -136,7 +136,7 @@
       "promptText": "",
       "author": "Iii",
       "image": "/images/product_image.webp",
-      "price": "7.99",
+      "price": 7.99,
       "currency": "USD",
       "ratings": []
     },
@@ -147,7 +147,7 @@
       "promptText": "",
       "author": "Jjj",
       "image": "/images/product_image_3.webp",
-      "price": "17.99",
+      "price": 17.99,
       "currency": "USD",
       "ratings": []
     },
@@ -158,7 +158,7 @@
       "promptText": "",
       "author": "Kkk",
       "image": "/images/product_image.webp",
-      "price": "12.99",
+      "price": 12.99,
       "currency": "USD",
       "ratings": []
     },
@@ -169,7 +169,7 @@
       "promptText": "",
       "author": "Lll",
       "image": "/images/product_image_3.webp",
-      "price": "14.50",
+      "price": 14.5,
       "currency": "USD",
       "ratings": []
     },
@@ -180,7 +180,7 @@
       "promptText": "",
       "author": "Mmm",
       "image": "/images/product_image_2.webp",
-      "price": "11.25",
+      "price": 11.25,
       "currency": "USD",
       "ratings": []
     },
@@ -191,7 +191,7 @@
       "promptText": "",
       "author": "Nnn",
       "image": "/images/product_image_3.webp",
-      "price": "16.49",
+      "price": 16.49,
       "currency": "USD",
       "ratings": []
     },
@@ -202,7 +202,7 @@
       "promptText": "",
       "author": "Ooo",
       "image": "/images/product_image.webp",
-      "price": "19.99",
+      "price": 19.99,
       "currency": "USD",
       "ratings": []
     },
@@ -213,7 +213,7 @@
       "promptText": "",
       "author": "Ppp",
       "image": "/images/product_image_3.webp",
-      "price": "9.49",
+      "price": 9.49,
       "currency": "USD",
       "ratings": []
     },
@@ -224,7 +224,7 @@
       "promptText": "",
       "author": "Qqq",
       "image": "/images/product_image.webp",
-      "price": "10.99",
+      "price": 10.99,
       "currency": "USD",
       "ratings": []
     },
@@ -235,7 +235,7 @@
       "promptText": "",
       "author": "Rrr",
       "image": "/images/product_image_3.webp",
-      "price": "24.99",
+      "price": 24.99,
       "currency": "USD",
       "ratings": []
     },
@@ -246,7 +246,7 @@
       "promptText": "",
       "author": "Sss",
       "image": "/images/product_image.webp",
-      "price": "13.75",
+      "price": 13.75,
       "currency": "USD",
       "ratings": []
     },
@@ -257,7 +257,7 @@
       "promptText": "",
       "author": "Ttt",
       "image": "/images/product_image_3.webp",
-      "price": "8.25",
+      "price": 8.25,
       "currency": "USD",
       "ratings": []
     },
@@ -268,7 +268,7 @@
       "promptText": "",
       "author": "Uuu",
       "image": "/images/product_image_2.webp",
-      "price": "21.50",
+      "price": 21.5,
       "currency": "USD",
       "ratings": []
     },
@@ -279,7 +279,7 @@
       "promptText": "",
       "author": "Vvv",
       "image": "/images/product_image_3.webp",
-      "price": "6.99",
+      "price": 6.99,
       "currency": "USD",
       "ratings": []
     },
@@ -290,7 +290,7 @@
       "promptText": "",
       "author": "Www",
       "image": "/images/product_image.webp",
-      "price": "15.00",
+      "price": 15,
       "currency": "USD",
       "ratings": []
     },
@@ -301,7 +301,7 @@
       "promptText": "",
       "author": "Xxx",
       "image": "/images/product_image_3.webp",
-      "price": "5.99",
+      "price": 5.99,
       "currency": "USD",
       "ratings": []
     },
@@ -312,7 +312,7 @@
       "promptText": "",
       "author": "Yyy",
       "image": "/images/product_image_2.webp",
-      "price": "12.99",
+      "price": 12.99,
       "currency": "USD",
       "ratings": []
     },
@@ -323,7 +323,7 @@
       "promptText": "",
       "author": "Zzz",
       "image": "/images/product_image_3.webp",
-      "price": "14.25",
+      "price": 14.25,
       "currency": "USD",
       "ratings": []
     },
@@ -334,7 +334,7 @@
       "promptText": "",
       "author": "Aaa",
       "image": "/images/product_image.webp",
-      "price": "18.99",
+      "price": 18.99,
       "currency": "USD",
       "ratings": []
     },
@@ -345,7 +345,7 @@
       "promptText": "bbbbbbbbbbbbbbbbbbbb",
       "author": "Bbb",
       "image": "/images/product_image_3.webp",
-      "price": "9.99",
+      "price": 9.99,
       "currency": "USD",
       "ratings": []
     },
@@ -356,7 +356,7 @@
       "promptText": "cccccccccccccccccccccccc",
       "author": "Ccc",
       "image": "/images/product_image.webp",
-      "price": "16.99",
+      "price": 16.99,
       "currency": "USD",
       "ratings": []
     },
@@ -367,7 +367,7 @@
       "promptText": "dddddddddddddddddddddddd",
       "author": "Ddd",
       "image": "/images/product_image_3.webp",
-      "price": "20.00",
+      "price": 20,
       "currency": "USD",
       "ratings": []
     },
@@ -379,9 +379,20 @@
       "promptText": "bbbbbbbbbbbbbbbbbbbb",
       "author": "Anonymous",
       "image": "/images/product_image.webp",
-      "price": "15.90",
+      "price": 15.9,
       "currency": "USD",
       "ratings": []
+    },
+    {
+      "id": "d81e",
+      "name": "eee",
+      "description": "eeeeeeeeeeeee",
+      "category": "eee",
+      "promptText": "eeeeeeeeeeeeeeeeeeeeeeee",
+      "author": "Anonymous",
+      "image": "/images/product_image.webp",
+      "price": "333.00",
+      "currency": "USD"
     }
   ],
   "users": [

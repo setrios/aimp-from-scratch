@@ -36,7 +36,7 @@ class ListView {
                         params._order = 'desc';
                         break;
                     case 'recent':
-                        params._sort = 'id'; // Assuming higher ID is more recent
+                        params._sort = 'id'; // higher ID is more recent
                         params._order = 'desc';
                         break;
                     case 'popularity':
