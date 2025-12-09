@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/css/main.css">
+    <script src="/js/router.js" defer></script>
     <title>Document</title>
 </head>
 
@@ -38,8 +39,12 @@
         <nav class="header__links hidden-mobile">
             <a href="/sell-prompt" class="header__link--sell" data-i18n="sell-your-prompt">Sell your prompt</a>
             <a href="/cart" class="header__link" data-i18n="cart">Cart</a>
+            <!-- 
             <a href="/login" class="header__link--login" data-i18n="login">Login</a>
             <a href="/signup" class="header__link--signup" data-i18n="signup">Sign up</a>
+             -->
+            <a href="#/login" class="header__link--login" data-i18n="login">Login</a>
+            <a href="#/signup" class="header__link--signup" data-i18n="signup">Sign up</a>
         </nav>
 
         <div class="header__hamburger" id="hamburger">
@@ -54,8 +59,12 @@
     <nav class="mobile-menu" id="mobileMenu">
         <a href="/sell-prompt" data-i18n="sell-your-prompt">Sell your prompt</a>
         <a href="/cart" data-i18n="cart">Cart</a>
+        <!-- 
         <a href="/login" data-i18n="login">Login</a>
-        <a href="/signup" data-i18n="signup">Sign up</a>
+        <a href="/signup" data-i18n="signup">Sign up</a> 
+        -->
+        <a href="#/login" data-i18n="login">Login</a>
+        <a href="#/signup" data-i18n="signup">Sign up</a>
     </nav>
 
 

@@ -98,6 +98,11 @@ app.post('/api/products/:id/rating', async (req, res) => {
     }
 });
 
+// API endpoints for hash router
+app.get('/api/view/home', (req, res) => ListView.renderHome(req, res));
+app.get('/api/view/login', (req, res) => FormController.renderLogin(req, res));
+app.get('/api/view/signup', (req, res) => FormController.renderSignup(req, res));
+
 // Start the server
 app.listen(3000, () => {
     console.log('Server running at http://localhost:3000');

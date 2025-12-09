@@ -1,12 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/css/main.css">
-    <title>Login</title>
-</head>
-<body>
+<%- include('head.html') %>
     <main class="auth-page">
         <a href="/" class="auth-page__back-link">Back</a>
         <h1 class="auth-page__title" data-i18n="login">Log in</h1>
@@ -51,5 +43,4 @@
         </form>
         <p class="auth-page__helper-text">Don't have an account? <a href="/signup" class="auth-page__link">Sign up</a>.</p>
     </main>
-</body>
-</html>
+<%- include('foot.html') %>
