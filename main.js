@@ -34,7 +34,6 @@ app.set('views', path.join(__dirname, 'views'));
 app.use(express.static(path.join(__dirname, 'public')));
 app.use('/locales', express.static(path.join(__dirname, 'locales')));
 
-/* ---------- ROUTES ---------- */
 
 // View routes
 app.get('/', (req, res) => ListView.renderHome(req, res));
