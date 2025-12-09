@@ -11,7 +11,7 @@
         <h3 class="home-products__subtitle" data-i18n="popular-prompts">Popular Prompts</h3>
         <div class="home-products__grid">
             <% for (var i = 0; i < products.length; i++) { %>
-                <a href="/prompt" class="product-card-link">
+                <a href="/prompt/<%= products[i].id %>" class="product-card-link">
                     <div class="product-card">
                         <img
                             src="<%= products[i].image %>"
@@ -41,7 +41,7 @@
         {
             "@type": "ListItem",
             "position": <%= i + 1 %>,
-            "url": "/prompt",
+            "url": "/prompt/<%= product.id %>",
             "item": {
             "@type": "Product",
             "name": "<%= product.name %>",

@@ -1,0 +1,325 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Prompt for something",
+      "description": "Doing something interesting unique and special",
+      "promptText": "",
+      "author": "Aaa",
+      "image": "/images/product_image.webp",
+      "price": "9.99",
+      "currency": "USD"
+    },
+    {
+      "id": "2",
+      "name": "Creative AI Prompt Pack",
+      "description": "Boost creativity with 50 high-quality AI prompts.",
+      "promptText": "",
+      "author": "Bbb",
+      "image": "/images/product_image_2.webp",
+      "price": "14.99",
+      "currency": "USD"
+    },
+    {
+      "id": "3",
+      "name": "Social Media Growth Prompts",
+      "description": "A curated set of prompts to boost engagement on all platforms.",
+      "promptText": "",
+      "author": "Ccc",
+      "image": "/images/product_image.webp",
+      "price": "12.49",
+      "currency": "USD"
+    },
+    {
+      "id": "4",
+      "name": "E-commerce Product Description Pack",
+      "description": "Generate high-converting product descriptions effortlessly.",
+      "promptText": "",
+      "author": "Ddd",
+      "image": "/images/product_image_2.webp",
+      "price": "11.99",
+      "currency": "USD"
+    },
+    {
+      "id": "5",
+      "name": "YouTube Content Ideas Bundle",
+      "description": "100+ unique video ideas tailored for any niche.",
+      "promptText": "",
+      "author": "Eee",
+      "image": "/images/product_image.webp",
+      "price": "8.99",
+      "currency": "USD"
+    },
+    {
+      "id": "6",
+      "name": "Blog Post Starter Kit",
+      "description": "Prompts designed to kickstart long-form content writing.",
+      "promptText": "",
+      "author": "Fff",
+      "image": "/images/product_image_2.webp",
+      "price": "10.50",
+      "currency": "USD"
+    },
+    {
+      "id": "7",
+      "name": "Brand Identity Prompt Collection",
+      "description": "Clarify your brand message with expert-crafted prompts.",
+      "promptText": "",
+      "author": "Ggg",
+      "image": "/images/product_image.webp",
+      "price": "13.25",
+      "currency": "USD"
+    },
+    {
+      "id": "8",
+      "name": "Marketing Strategy Prompt Pack",
+      "description": "Develop powerful strategies with structured prompts.",
+      "promptText": "",
+      "author": "Hhh",
+      "image": "/images/product_image_2.webp",
+      "price": "15.75",
+      "currency": "USD"
+    },
+    {
+      "id": "9",
+      "name": "Personal Development Prompts",
+      "description": "Prompts focused on reflection, planning, and motivation.",
+      "promptText": "",
+      "author": "Iii",
+      "image": "/images/product_image.webp",
+      "price": "7.99",
+      "currency": "USD"
+    },
+    {
+      "id": "10",
+      "name": "Fiction Writing Prompt Bundle",
+      "description": "Over 200 prompts for novels, short stories, and character development.",
+      "promptText": "",
+      "author": "Jjj",
+      "image": "/images/product_image_3.webp",
+      "price": "17.99",
+      "currency": "USD"
+    },
+    {
+      "id": "11",
+      "name": "Academic Research Assistant",
+      "description": "Prompts to structure papers, formulate hypotheses, and analyze data.",
+      "promptText": "",
+      "author": "Kkk",
+      "image": "/images/product_image.webp",
+      "price": "12.99",
+      "currency": "USD"
+    },
+    {
+      "id": "12",
+      "name": "SEO Content Optimization Pack",
+      "description": "Create search-engine-optimized articles and meta descriptions.",
+      "promptText": "",
+      "author": "Lll",
+      "image": "/images/product_image_3.webp",
+      "price": "14.50",
+      "currency": "USD"
+    },
+    {
+      "id": "13",
+      "name": "Email Marketing Mastery",
+      "description": "Craft compelling subject lines and high-converting email sequences.",
+      "promptText": "",
+      "author": "Mmm",
+      "image": "/images/product_image_2.webp",
+      "price": "11.25",
+      "currency": "USD"
+    },
+    {
+      "id": "14",
+      "name": "AI Art & Image Generation Guide",
+      "description": "Detailed prompts for stunning visual art across multiple AI tools.",
+      "promptText": "",
+      "author": "Nnn",
+      "image": "/images/product_image_3.webp",
+      "price": "16.49",
+      "currency": "USD"
+    },
+    {
+      "id": "15",
+      "name": "Business Plan & Pitch Deck Prompts",
+      "description": "Step-by-step prompts to build investor-ready business documents.",
+      "promptText": "",
+      "author": "Ooo",
+      "image": "/images/product_image.webp",
+      "price": "19.99",
+      "currency": "USD"
+    },
+    {
+      "id": "16",
+      "name": "Customer Service Script Generator",
+      "description": "Handle any situation with professionally crafted response templates.",
+      "promptText": "",
+      "author": "Ppp",
+      "image": "/images/product_image_3.webp",
+      "price": "9.49",
+      "currency": "USD"
+    },
+    {
+      "id": "17",
+      "name": "Podcast Episode Idea Vault",
+      "description": "Never run out of topics with this extensive prompt library.",
+      "promptText": "",
+      "author": "Qqq",
+      "image": "/images/product_image.webp",
+      "price": "10.99",
+      "currency": "USD"
+    },
+    {
+      "id": "18",
+      "name": "Legal Document Assistant",
+      "description": "Prompts to draft and review basic contracts, NDAs, and agreements.",
+      "promptText": "",
+      "author": "Rrr",
+      "image": "/images/product_image_3.webp",
+      "price": "24.99",
+      "currency": "USD"
+    },
+    {
+      "id": "19",
+      "name": "Fitness & Nutrition Planner",
+      "description": "Create personalized workout routines and meal plans with AI.",
+      "promptText": "",
+      "author": "Sss",
+      "image": "/images/product_image.webp",
+      "price": "13.75",
+      "currency": "USD"
+    },
+    {
+      "id": "20",
+      "name": "Travel Itinerary Crafting Kit",
+      "description": "Generate detailed, personalized travel plans for any destination.",
+      "promptText": "",
+      "author": "Ttt",
+      "image": "/images/product_image_3.webp",
+      "price": "8.25",
+      "currency": "USD"
+    },
+    {
+      "id": "21",
+      "name": "Grant & Proposal Writing Pack",
+      "description": "Maximize your funding chances with persuasive writing prompts.",
+      "promptText": "",
+      "author": "Uuu",
+      "image": "/images/product_image_2.webp",
+      "price": "21.50",
+      "currency": "USD"
+    },
+    {
+      "id": "22",
+      "name": "Children's Story Creator",
+      "description": "Fun and engaging prompts for writing stories for young readers.",
+      "promptText": "",
+      "author": "Vvv",
+      "image": "/images/product_image_3.webp",
+      "price": "6.99",
+      "currency": "USD"
+    },
+    {
+      "id": "23",
+      "name": "Coding & Debugging Assistant",
+      "description": "Prompts to explain concepts, write code, and solve errors.",
+      "promptText": "",
+      "author": "Www",
+      "image": "/images/product_image.webp",
+      "price": "15.00",
+      "currency": "USD"
+    },
+    {
+      "id": "24",
+      "name": "Mindfulness & Meditation Guide",
+      "description": "Prompts for daily reflection, gratitude, and stress reduction.",
+      "promptText": "",
+      "author": "Xxx",
+      "image": "/images/product_image_3.webp",
+      "price": "5.99",
+      "currency": "USD"
+    },
+    {
+      "id": "25",
+      "name": "Real Estate Listing Optimizer",
+      "description": "Write captivating property descriptions that attract buyers.",
+      "promptText": "",
+      "author": "Yyy",
+      "image": "/images/product_image_2.webp",
+      "price": "12.99",
+      "currency": "USD"
+    },
+    {
+      "id": "26",
+      "name": "Music Theory & Songwriting Aid",
+      "description": "Generate lyrics, chord progressions, and musical ideas.",
+      "promptText": "",
+      "author": "Zzz",
+      "image": "/images/product_image_3.webp",
+      "price": "14.25",
+      "currency": "USD"
+    },
+    {
+      "id": "27",
+      "name": "Crisis Communication Template",
+      "description": "Prepare clear and responsible messages for difficult situations.",
+      "promptText": "",
+      "author": "Aaa",
+      "image": "/images/product_image.webp",
+      "price": "18.99",
+      "currency": "USD"
+    },
+
+    {
+      "id": "28",
+      "name": "Language Learning Companion",
+      "description": "Practice conversations, grammar, and vocabulary in any language.",
+      "promptText": "bbbbbbbbbbbbbbbbbbbb",
+      "author": "Bbb",
+      "image": "/images/product_image_3.webp",
+      "price": "9.99",
+      "currency": "USD"
+    },
+    {
+      "id": "29",
+      "name": "Game Design & Worldbuilding",
+      "description": "Create characters, plots, and entire worlds for your games.",
+      "promptText": "cccccccccccccccccccccccc",
+      "author": "Ccc",
+      "image": "/images/product_image.webp",
+      "price": "16.99",
+      "currency": "USD"
+    },
+    {
+      "id": "30",
+      "name": "Data Analysis & Visualization Prompt Set",
+      "description": "Interpret data trends and create reports with clear insights.",
+      "promptText": "dddddddddddddddddddddddd",
+      "author": "Ddd",
+      "image": "/images/product_image_3.webp",
+      "price": "20.00",
+      "currency": "USD"
+    },
+    {
+      "id": "f91e",
+      "name": "bbbb",
+      "description": "bbbbbbbbbb",
+      "category": "bbb",
+      "promptText": "bbbbbbbbbbbbbbbbbbbb",
+      "author": "Anonymous",
+      "image": "/images/product_image.webp",
+      "price": "15.90",
+      "currency": "USD"
+    }
+  ],
+
+  "users": [
+    {
+      "id": "1bc8",
+      "email": "aaa@mail.com",
+      "password": "aaaaaa",
+      "createdAt": "2025-12-09T16:33:06.077Z"
+    }
+  ]
+}

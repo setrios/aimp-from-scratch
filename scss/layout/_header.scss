@@ -13,9 +13,17 @@
         flex-shrink: 0;
     }
 
+    &__search-form {
+        flex: 1 1 auto;
+        display: flex;
+        justify-content: center;
+    }
+
 
     &__search {
-        flex: 1 1 auto;     
+        flex: 1 1 auto;
+        width: 100%;
+        /* Take full width of the form container */
         max-width: 500px;
         min-width: 80px;
         margin: 0 $spacing-md;

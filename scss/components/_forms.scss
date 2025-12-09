@@ -26,3 +26,18 @@
 		}
 	}
 }
+
+.error-message {
+    color: $color-danger;
+    font-size: 0.875rem;
+    margin-top: $spacing-sm;
+    display: block;
+
+    &--general {
+        background-color: $color-danger-bg;
+        padding: $spacing-md;
+        border-radius: $radius-md;
+        margin-bottom: $spacing-md;
+        border-left: 4px solid $color-danger;
+    }
+}

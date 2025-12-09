@@ -1,18 +1,39 @@
 <!DOCTYPE html>
 <html lang="<%= locale %>">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/css/main.css">
     <title>Document</title>
 </head>
+
 <body>
     <header class="header">
         <a href="/" class="header__logo-link">
             <img src="/images/logo.svg" alt="Logo" class="header__logo-img">
         </a>
 
-        <input type="text" name="search" placeholder="Search" class="header__search">
+        <form action="/prompt-list" method="GET" class="header__search-form">
+            <input type="text" name="search" placeholder="Search" class="header__search"
+                value="<%= (typeof query !== 'undefined' && query.search) ? query.search : '' %>">
+
+            <% if (typeof query !=='undefined' ) { %>
+                <% if (query.sort) { %>
+                    <input type="hidden" name="sort" value="<%= query.sort %>">
+                    <% } %>
+                        <% if (query.filter_author) { %>
+                            <% if (Array.isArray(query.filter_author)) { %>
+                                <% query.filter_author.forEach(author=> { %>
+                                    <input type="hidden" name="filter_author" value="<%= author %>">
+                                    <% }) %>
+                                        <% } else { %>
+                                            <input type="hidden" name="filter_author"
+                                                value="<%= query.filter_author %>">
+                                            <% } %>
+                                                <% } %>
+                                                    <% } %>
+        </form>
 
         <nav class="header__links hidden-mobile">
             <a href="/sell-prompt" class="header__link--sell" data-i18n="sell-your-prompt">Sell your prompt</a>
@@ -29,22 +50,22 @@
     </header>
 
 
-<!-- MOBILE MENU DROPDOWN -->
-<nav class="mobile-menu" id="mobileMenu">
-    <a href="/sell-prompt" data-i18n="sell-your-prompt">Sell your prompt</a>
-    <a href="/cart" data-i18n="cart">Cart</a>
-    <a href="/login" data-i18n="login">Login</a>
-    <a href="/signup" data-i18n="signup">Sign up</a>
-</nav>
-    
+    <!-- MOBILE MENU DROPDOWN -->
+    <nav class="mobile-menu" id="mobileMenu">
+        <a href="/sell-prompt" data-i18n="sell-your-prompt">Sell your prompt</a>
+        <a href="/cart" data-i18n="cart">Cart</a>
+        <a href="/login" data-i18n="login">Login</a>
+        <a href="/signup" data-i18n="signup">Sign up</a>
+    </nav>
 
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-    const hamburger = document.getElementById("hamburger");
-    const mobileMenu = document.getElementById("mobileMenu");
 
-    hamburger.addEventListener("click", () => {
-        mobileMenu.classList.toggle("open");
-    });
-});
-</script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const hamburger = document.getElementById("hamburger");
+            const mobileMenu = document.getElementById("mobileMenu");
+
+            hamburger.addEventListener("click", () => {
+                mobileMenu.classList.toggle("open");
+            });
+        });
+    </script>

@@ -210,7 +210,6 @@ main {
     max-width: 100%;
   }
 }
-/* --- UTIL CLASSES -- */
 [class*=col-] {
   width: 100%;
 }
@@ -291,8 +290,15 @@ main {
   height: 40px;
   flex-shrink: 0;
 }
+.header__search-form {
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+}
 .header__search {
   flex: 1 1 auto;
+  width: 100%;
+  /* Take full width of the form container */
   max-width: 500px;
   min-width: 80px;
   margin: 0 16px;
@@ -401,7 +407,6 @@ main {
 }
 
 button {
-  cursor: pointer;
   border: 1px solid #DFDEDC;
   font-family: inherit;
   transition: all 0.2s ease;
@@ -603,6 +608,20 @@ button {
   outline: none;
   border-color: #00ACAC;
   box-shadow: 0 0 0 3px #DEF3F3;
+}
+
+.error-message {
+  color: #E62727;
+  font-size: 0.875rem;
+  margin-top: 8px;
+  display: block;
+}
+.error-message--general {
+  background-color: #e09191;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  border-left: 4px solid #E62727;
 }
 
 .hero {

@@ -1,121 +1,121 @@
 <%- include('head.html') %>
-<main class="catalog-page">
-    <section class="catalog-page__header">
-        <h3 class="catalog-page__title" data-i18n="product-list">Product List</h3>
-        <p class="catalog-page__breadcrumb">Midjourney > Nature</p>
+    <main class="catalog-page">
+        <section class="catalog-page__header">
+            <h3 class="catalog-page__title" data-i18n="product-list">Product List</h3>
+            <p class="catalog-page__breadcrumb">Midjourney > Nature</p>
 
-    </section>
-    <div class="catalog-page__liner">
-        <hr class="catalog-page__divider">
-        <label for="sort" class="catalog-page__sort-label" data-i18n="sort-by">Sort by</label>
-        <select name="sort_order" id="sort" class="catalog-page__sort-select">
-            <option value="popularity" selected>Popularity</option>
-            <option value="recent">Recently added</option>
-            <option value="lowest_price">Lowest price</option>
-            <option value="highest_price">Highest price</option>
-        </select>
-    </div>
-    <section class="catalog-page__content">
-        <aside class="filters col-3">
-            <h4 class="filters__title" data-i18n="filters">Filters</h4>
+        </section>
+        <form action="/prompt-list" method="GET" id="filterForm">
+            <% if (query.search) { %>
+                <input type="hidden" name="search" value="<%= query.search %>">
+                <% } %>
+                    <div class="catalog-page__liner">
+
+                        <hr class="catalog-page__divider">
+                        <label for="sort" class="catalog-page__sort-label" data-i18n="sort-by">Sort by</label>
+                        <select name="sort" id="sort" class="catalog-page__sort-select" onchange="this.form.submit()">
+                            <option value="popularity" <%=query.sort==='popularity' ? 'selected' : '' %>>Popularity
+                            </option>
+                            <option value="recent" <%=query.sort==='recent' ? 'selected' : '' %>>Recently added</option>
+                            <option value="lowest_price" <%=query.sort==='lowest_price' ? 'selected' : '' %>>Lowest
+                                price
+                            </option>
+                            <option value="highest_price" <%=query.sort==='highest_price' ? 'selected' : '' %>>Highest
+                                price
+                            </option>
+                        </select>
+                    </div>
+                    <section class="catalog-page__content">
+                        <aside class="filters col-3">
+                            <h4 class="filters__title" data-i18n="filters">Filters</h4>
+                            <fieldset class="filters__group">
+                                <legend class="filters__group-title">Authors</legend>
+                                <% authors.forEach(function(author, index) { %>
+                                    <div class="filters__item">
+                                        <label for="author_<%= index %>" class="filters__label">
+                                            <%= author %>
+                                        </label>
+                                        <input type="checkbox" name="filter_author" value="<%= author %>"
+                                            id="author_<%= index %>" class="filters__checkbox"
+                                            <%=(Array.isArray(query.filter_author) ?
+                                            query.filter_author.includes(author) : query.filter_author===author)
+                                            ? 'checked' : '' %>
+                                        onchange="this.form.submit()">
+                                    </div>
+                                    <% }); %>
+                            </fieldset>
+                            <!-- 
             <fieldset class="filters__group">
                 <legend class="filters__group-title">Category 1</legend>
-                <div class="filters__item">
-                    <label for="f1" class="filters__label">Filter 1</label>
-                    <input type="checkbox" name="f1" id="f1" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f2" class="filters__label">Filter 2</label>
-                    <input type="checkbox" name="f2" id="f2" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f3" class="filters__label">Filter 3</label>
-                    <input type="checkbox" name="f3" id="f3" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f4" class="filters__label">Filter 4</label>
-                    <input type="checkbox" name="f4" id="f4" class="filters__checkbox">
-                </div>
-            </fieldset>
-            <fieldset class="filters__group">
-                <legend class="filters__group-title">Category 2</legend>
-                <div class="filters__item">
-                    <label for="f1" class="filters__label">Filter 1</label>
-                    <input type="checkbox" name="f1" id="f1" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f2" class="filters__label">Filter 2</label>
-                    <input type="checkbox" name="f2" id="f2" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f3" class="filters__label">Filter 3</label>
-                    <input type="checkbox" name="f3" id="f3" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f4" class="filters__label">Filter 4</label>
-                    <input type="checkbox" name="f4" id="f4" class="filters__checkbox">
-                </div>
-            </fieldset>
-            <fieldset class="filters__group">
-                <legend class="filters__group-title">Category 3</legend>
-                <div class="filters__item">
-                    <label for="f1" class="filters__label">Filter 1</label>
-                    <input type="checkbox" name="f1" id="f1" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f2" class="filters__label">Filter 2</label>
-                    <input type="checkbox" name="f2" id="f2" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f3" class="filters__label">Filter 3</label>
-                    <input type="checkbox" name="f3" id="f3" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f4" class="filters__label">Filter 4</label>
-                    <input type="checkbox" name="f4" id="f4" class="filters__checkbox">
-                </div>
-            </fieldset>
-            <fieldset class="filters__group">
-                <legend class="filters__group-title">Category 4</legend>
-                <div class="filters__item">
-                    <label for="f1" class="filters__label">Filter 1</label>
-                    <input type="checkbox" name="f1" id="f1" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f2" class="filters__label">Filter 2</label>
-                    <input type="checkbox" name="f2" id="f2" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f3" class="filters__label">Filter 3</label>
-                    <input type="checkbox" name="f3" id="f3" class="filters__checkbox">
-                </div>
-                <div class="filters__item">
-                    <label for="f4" class="filters__label">Filter 4</label>
-                    <input type="checkbox" name="f4" id="f4" class="filters__checkbox">
-                </div>
-            </fieldset>
-        </aside>
-        <div class="product-grid col-9">
-            <% for (var i = 0; i < products.length; i++) { %>
-                <a href="/prompt" class="product-card-link">
-                    <div class="product-card">
-                        <img
-                            src="<%= products[i].image %>"
-                            alt="product_image"
-                            class="product-card__image"
-                        />
-                        <h5 class="product-card__title"><%= products[i].name %></h5>
-                        <p class="product-card__description"><%= products[i].description %></p>
-                        <p class="product-card__author"><%= products[i].author %></p>
-                        <h4 class="product-card__price">$<%= products[i].price %></h4>
-                    </div>
-                </a>
-            <% } %>
-        </div>
-    </section>
-</main>
+                ... placeholders removed or commented out ...
+            </fieldset> 
+            -->
+                        </aside>
+                        <div class="product-grid col-9">
+                            <% for (var i=0; i < products.length; i++) { %>
+                                <a href="/prompt/<%= products[i].id %>" class="product-card-link">
+                                    <div class="product-card">
+                                        <img src="<%= products[i].image %>" alt="product_image"
+                                            class="product-card__image" />
+                                        <h5 class="product-card__title">
+                                            <%= products[i].name %>
+                                        </h5>
+                                        <p class="product-card__description">
+                                            <%= products[i].description %>
+                                        </p>
+                                        <p class="product-card__author">
+                                            <%= products[i].author %>
+                                        </p>
+                                        <h4 class="product-card__price">$<%= products[i].price %>
+                                        </h4>
+                                    </div>
+                                </a>
+                                <% } %>
 
-<script type="application/ld+json">
+                                    <% if (totalPages> 1) { %>
+                                        <div class="pagination"
+                                            style="width: 100%; display: flex; justify-content: center; margin-top: 20px; gap: 10px;">
+                                            <% function getPageUrl(p) { let params=new URLSearchParams(); if
+                                                (query.search) params.append('search', query.search); if (query.sort)
+                                                params.append('sort', query.sort); if (query.filter_author) {
+                                                if(Array.isArray(query.filter_author)) { query.filter_author.forEach(a=>
+                                                params.append('filter_author', a));
+                                                } else {
+                                                params.append('filter_author', query.filter_author);
+                                                }
+                                                }
+                                                params.append('page', p);
+                                                return '/prompt-list?' + params.toString();
+                                                }
+                                                %>
+
+                                                <% if (page> 1) { %>
+                                                    <a href="<%= getPageUrl(page - 1) %>"
+                                                        class="pagination__link">&laquo;
+                                                        Prev</a>
+                                                    <% } %>
+
+                                                        <% for(let p=1; p <=totalPages; p++) { %>
+                                                            <a href="<%= getPageUrl(p) %>"
+                                                                class="pagination__link <%= p === page ? 'active' : '' %>"
+                                                                style="<%= p === page ? 'font-weight: bold; text-decoration: underline;' : '' %>">
+                                                                <%= p %>
+                                                            </a>
+                                                            <% } %>
+
+                                                                <% if (page < totalPages) { %>
+                                                                    <a href="<%= getPageUrl(page + 1) %>"
+                                                                        class="pagination__link">Next &raquo;</a>
+                                                                    <% } %>
+                                        </div>
+                                        <% } %>
+                        </div>
+
+                    </section>
+        </form>
+    </main>
+
+    <script type="application/ld+json">
     {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -124,7 +124,7 @@
         {
             "@type": "ListItem",
             "position": <%= i + 1 %>,
-            "url": "/prompt",
+            "url": "/prompt/<%= product.id %>",
             "item": {
             "@type": "Product",
             "name": "<%= product.name %>",
@@ -147,4 +147,4 @@
     }
 </script>
 
-<%- include('foot.html') %>
+    <%- include('foot.html') %>

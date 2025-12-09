@@ -2,27 +2,54 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/css/main.css">
-    <title>Document</title>
+    <title>Login</title>
 </head>
 <body>
     <main class="auth-page">
         <a href="/" class="auth-page__back-link">Back</a>
         <h1 class="auth-page__title" data-i18n="login">Log in</h1>
-
-        <form action="/login-form" method="post" class="auth-form">
+        
+        <% if (locals.errors && locals.errors.general) { %>
+            <div class="error-message error-message--general">
+                <%= errors.general %>
+            </div>
+        <% } %>
+        
+        <form action="/login" method="post" class="auth-form">
             <label for="email" class="auth-form__label" data-i18n="email">email:</label><br>
-            <input type="email" id="email" name="email" class="auth-form__input auth-form__input--email" required><br><br>
-
+            <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                class="auth-form__input auth-form__input--email" 
+                value="<%= locals.oldData && locals.oldData.email || '' %>"
+                maxlength="255"
+                required
+            ><br>
+            <% if (locals.errors && locals.errors.email) { %>
+                <span class="error-message"><%= errors.email %></span><br>
+            <% } %>
+            <br>
+            
             <label for="password" class="auth-form__label" data-i18n="password">password:</label><br>
-            <input type="password" id="password" name="password" class="auth-form__input auth-form__input--password" required><br><br>
-
-            <input type="submit" value="Sign Up" class="auth-form__submit">
+            <input 
+                type="password" 
+                id="password" 
+                name="password" 
+                class="auth-form__input auth-form__input--password" 
+                maxlength="255"
+                required
+            ><br>
+            <% if (locals.errors && locals.errors.password) { %>
+                <span class="error-message"><%= errors.password %></span><br>
+            <% } %>
+            <br>
+            
+            <input type="submit" value="Log In" class="auth-form__submit">
         </form>
-
-        <p class="auth-page__helper-text">Forgot password? <a href="" class="auth-page__link">Reset password</a>.</p>
-        <p class="auth-page__helper-text">Don't have an account? <a href="" class="auth-page__link">Sign up</a>.</p>
+        <p class="auth-page__helper-text">Don't have an account? <a href="/signup" class="auth-page__link">Sign up</a>.</p>
     </main>
 </body>
 </html>

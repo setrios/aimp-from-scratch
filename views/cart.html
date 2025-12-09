@@ -3,7 +3,7 @@
     <h3 class="cart-page__title" data-i18n="shopping-cart-items"></h3>
     <section class="cart-page__items col-8">
         <% for (var i = 0; i < 4; i++) { %>
-            <a href="/prompt" class="product-card-link">
+            <a href="/prompt/<%= products[i].id %>" class="product-card-link">
                 <div class="cart-item">
                     <img src="images/product_image.webp" alt="product_image" class="cart-item__image">
                     <div class="cart-item__content">

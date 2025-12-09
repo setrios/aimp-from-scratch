@@ -1,0 +1,36 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# Environment variables
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# Editor/OS specific files
+.DS_Store
+.vscode/
+*.sublime-project
+*.sublime-workspace
+Thumbs.db
+ehthumbs.db
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Test files
+*.spec.js
+*.test.js
