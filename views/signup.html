@@ -17,7 +17,7 @@
             </div>
         <% } %>
         
-        <form action="/signup" method="post" class="auth-form">
+        <form action="/signup" method="post" class="auth-form" novalidate>
             <label for="email" class="auth-form__label" data-i18n="email">email:</label><br>
             <input 
                 type="email" 
@@ -29,10 +29,10 @@
                 required
             ><br>
             <% if (locals.errors && locals.errors.email) { %>
-                <span class="error-message"><%= errors.email %></span><br>
+                <span class="error-message"><%= errors.email %></span>
             <% } %>
             <br>
-            
+
             <label for="password" class="auth-form__label" data-i18n="password">password:</label><br>
             <input 
                 type="password" 
@@ -44,7 +44,7 @@
                 required
             ><br>
             <% if (locals.errors && locals.errors.password) { %>
-                <span class="error-message"><%= errors.password %></span><br>
+                <span class="error-message"><%= errors.password %></span>
             <% } %>
             <br>
             
@@ -58,7 +58,7 @@
                 required
             ><br>
             <% if (locals.errors && locals.errors['password-confirm']) { %>
-                <span class="error-message"><%= errors['password-confirm'] %></span><br>
+                <span class="error-message"><%= errors['password-confirm'] %></span>
             <% } %>
             <br>
             

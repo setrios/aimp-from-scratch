@@ -59,13 +59,117 @@
     </nav>
 
 
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-overlay__spinner"></div>
+    </div>
+
+    <!-- Error Notification -->
+    <div class="error-notification" id="errorNotification">
+        <button class="error-notification__close" onclick="hideError()">&times;</button>
+        <p class="error-notification__message" id="errorMessage"></p>
+    </div>
+
     <script>
+        // Loading indicator functions - defined early to be available immediately
+        function showLoading() {
+            const overlay = document.getElementById('loadingOverlay');
+            if (overlay) overlay.classList.add('active');
+        }
+
+        function hideLoading() {
+            const overlay = document.getElementById('loadingOverlay');
+            if (overlay) overlay.classList.remove('active');
+        }
+
+        // Error notification functions
+        function showError(message) {
+            const notification = document.getElementById('errorNotification');
+            const messageEl = document.getElementById('errorMessage');
+            if (notification && messageEl) {
+                messageEl.textContent = message;
+                notification.classList.add('active');
+                // Auto-hide after 5 seconds
+                setTimeout(hideError, 5000);
+            }
+        }
+
+        function hideError() {
+            const notification = document.getElementById('errorNotification');
+            if (notification) notification.classList.remove('active');
+        }
+
+        // CRITICAL: Always hide loading overlay when page loads/restores
+        // This handles all cases: initial load, back/forward navigation, bfcache restore
+        
+        // Immediate execution - hide overlay as soon as script runs
+        (function() {
+            hideLoading();
+        })();
+
+        // Hide on DOMContentLoaded
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', hideLoading);
+        } else {
+            // DOM already loaded, hide immediately
+            hideLoading();
+        }
+
+        // Hide on window load
+        window.addEventListener('load', hideLoading);
+        
+        // Hide on pageshow (handles back/forward navigation and bfcache)
+        window.addEventListener('pageshow', function(event) {
+            // Always hide loading overlay when page is shown
+            hideLoading();
+        });
+
+        // Hide on pagehide (cleanup before navigation)
+        window.addEventListener('pagehide', function(event) {
+            // Don't show loading on pagehide, just ensure it's hidden
+            hideLoading();
+        });
+
+        // Main DOM ready handler
         document.addEventListener("DOMContentLoaded", () => {
             const hamburger = document.getElementById("hamburger");
             const mobileMenu = document.getElementById("mobileMenu");
 
-            hamburger.addEventListener("click", () => {
-                mobileMenu.classList.toggle("open");
+            if (hamburger && mobileMenu) {
+                hamburger.addEventListener("click", () => {
+                    mobileMenu.classList.toggle("open");
+                });
+            }
+
+            // Show loading indicator on page navigation
+            const links = document.querySelectorAll('a[href^="/"]');
+            links.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    // Don't show loading for same-page anchors or external links
+                    if (link.href && !link.href.startsWith(window.location.origin)) return;
+                    if (link.getAttribute('href').startsWith('#')) return;
+                    
+                    // Show loading before navigation
+                    showLoading();
+                });
             });
+
+            // Show loading on form submissions
+            const forms = document.querySelectorAll('form');
+            forms.forEach(form => {
+                form.addEventListener('submit', () => {
+                    showLoading();
+                });
+            });
+
+            // Final safety check - ensure overlay is hidden
+            setTimeout(hideLoading, 100);
         });
+        
+        // Handle errors from server (if any error messages are passed)
+        <% if (typeof error !== 'undefined' && error) { %>
+            if (typeof showError === 'function') {
+                showError('<%= error %>');
+            }
+        <% } %>
     </script>

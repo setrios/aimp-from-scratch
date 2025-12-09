@@ -1,58 +1,59 @@
 <%- include('head.html') %>
 <main class="prompt-detail">
+    <% if (product) { %>
     <section class="prompt-detail__starter">
         <div class="prompt-detail__image-wrapper col-6">
             <picture class="prompt-detail__picture">
-                <source srcset="/images/product_image.webp" media="(min-width: 1024px)">
-                <img src="/images/product_image.webp" alt="product_image" class="prompt-detail__image" />
+                <source srcset="<%= product.image %>" media="(min-width: 1024px)">
+                <img src="<%= product.image %>" alt="<%= product.name %>" class="prompt-detail__image" />
             </picture>
         </div>
         <div class="prompt-detail__info col-6">
-            <h3 class="prompt-detail__title">Prompt for something</h3>
-            <a href="" class="prompt-detail__tag-link"><button class="prompt-detail__tag">tag</button></a>
-            <a href="" class="prompt-detail__tag-link"><button class="prompt-detail__tag">longer tag</button></a>
-            <a href="" class="prompt-detail__tag-link"><button class="prompt-detail__tag">longer longer tag</button></a>
-            <a href="" class="prompt-detail__tag-link"><button class="prompt-detail__tag">tag</button></a>
-            <h4 class="prompt-detail__price">9.99$</h4>
+            <h3 class="prompt-detail__title"><%= product.name %></h3>
+            <% if (product.category) { %>
+                <span class="prompt-detail__tag-link">
+                    <button class="prompt-detail__tag"><%= product.category %></button>
+                </span>
+            <% } %>
+            <h4 class="prompt-detail__price">$<%= product.price %></h4>
             <a href="" class="prompt-detail__cta-link">
                 <button class="prompt-detail__cta-button" data-i18n="add-to-cart">Add to cart</button>
             </a>
         </div>
     </section>
+    <% } else { %>
+    <section class="prompt-detail__starter">
+        <div class="prompt-detail__info col-12">
+            <p>Prompt not found.</p>
+        </div>
+    </section>
+    <% } %>
+    <% if (product) { %>
     <section class="prompt-detail__description">
         <div class="prompt-detail__description-content col-7">
             <h4 class="prompt-detail__description-title" data-i18n="description">Description</h4>
             <p class="prompt-detail__description-text">
-                Fusce nec ultrices ante. Praesent elementum rhoncus nibh, non venenatis erat. 
-                Quisque vel dictum dui. Nam vehicula, libero a egestas iaculis, dui dolor dapibus elit, 
-                et sollicitudin diam purus dapibus libero. Nulla venenatis, nisi ac aliquam sagittis, 
-                velit lorem efficitur justo, id tincidunt nunc erat eu sem. Pellentesque venenatis urna ipsum, 
-                id tincidunt arcu ullamcorper eu. Aenean sagittis ipsum non nisl mattis, 
-                a pellentesque odio consequat.
+                <%= product.description %>
             </p>
+            <% if (product.promptText) { %>
+            <h4 class="prompt-detail__description-title" style="margin-top: 2rem;" data-i18n="prompt-text">Prompt Text</h4>
             <p class="prompt-detail__description-text">
-                Aliquam cursus bibendum elit, sed fermentum enim interdum rutrum. 
-                Aliquam tortor ante, varius sed nulla sed, auctor tristique ligula. 
-                Donec vel lacus id ligula tempus tempor. Vestibulum blandit vel turpis quis euismod. 
-                Sed egestas cursus turpis, vel convallis massa imperdiet id. Duis ornare, nisl a mollis interdum, 
-                massa lacus vestibulum orci, sit amet efficitur velit sem id sapien. Duis fringilla turpis 
-                vitae cursus sagittis. Maecenas vestibulum, tortor at posuere posuere, ex est varius libero, 
-                nec finibus odio nulla pulvinar orci.
+                <%= product.promptText %>
             </p>
+            <% } %>
         </div>
         <div class="prompt-detail__author-wrapper col-5">
             <div class="author-card">
-                <img src="images/user.webp" alt="author_avatar" class="author-card__avatar">
-                <h5 class="author-card__nickname">authornickname</h5>
+                <img src="/images/user.webp" alt="<%= product.author %> avatar" class="author-card__avatar">
+                <h5 class="author-card__nickname"><%= product.author %></h5>
                 <hr class="author-card__divider">
                 <p class="author-card__bio">
-                    Mauris finibus, leo id feugiat vulputate, eros augue efficitur libero, 
-                    et posuere metus leo sit amet leo. Donec euismod sollicitudin arcu vel tempus. 
-                    Duis viverra mauris id urna placerat, id facilisis augue feugiat.
+                    No bio yet
                 </p>
             </div>
         </div>
     </section>
+    <% } %>
     <section class="similar-prompts">
         <h4 class="similar-prompts__title" data-i18n="similar-prompts">Similar Prompts</h4>
         <div class="similar-prompts__grid">
@@ -86,7 +87,7 @@
                 <a href="" class="review-card-link">
                     <div class="review-card">
                         <div class="review-card__header">
-                            <img src="images/user.webp" alt="product_image" class="review-card__avatar">
+                            <img src="/images/user.webp" alt="product_image" class="review-card__avatar">
                             <h5 class="review-card__nickname">nickname</h5>
                         </div>
                         <hr class="review-card__divider">
@@ -102,36 +103,26 @@
     </section>
 </main>
 
+<% if (product) { %>
 <script type="application/ld+json">
     {
     "@context": "https://schema.org",
-    "@type": "ItemList",
-    "itemListElement": [
-        <% products.forEach(function(product, i) { %>
-        {
-            "@type": "ListItem",
-            "position": <%= i + 1 %>,
-            "url": "/prompt/<%= product.id %>",
-            "item": {
-            "@type": "Product",
-            "name": "<%= product.name %>",
-            "description": "<%= product.description %>",
-            "image": "<%= product.image %>",
-            "brand": {
-                "@type": "Person",
-                "name": "<%= product.author %>"
-            },
-            "offers": {
-                "@type": "Offer",
-                "priceCurrency": "<%= product.currency %>",
-                "price": "<%= product.price %>",
-                "availability": "https://schema.org/InStock" 
-            }
-            }
-        }<% if (i !== products.length - 1) { %>,<% } %>
-        <% }); %>
-    ]
+    "@type": "Product",
+    "name": "<%= product.name %>",
+    "description": "<%= product.description %>",
+    "image": "<%= product.image %>",
+    "brand": {
+        "@type": "Person",
+        "name": "<%= product.author %>"
+    },
+    "offers": {
+        "@type": "Offer",
+        "priceCurrency": "<%= product.currency || 'USD' %>",
+        "price": "<%= product.price %>",
+        "availability": "https://schema.org/InStock" 
+    }
     }
 </script>
+<% } %>
 
 <%- include('foot.html') %>

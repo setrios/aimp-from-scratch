@@ -41,9 +41,17 @@ app.get('/prompt-list', (req, res) => ListView.renderPrompts(req, res));
 app.get('/prompt/:id', (req, res) => ListView.renderPromptDetail(req, res));
 
 app.get('/cart', async (req, res) => {
-    const allProducts = await ItemService.getAll();
-    const products = allProducts.slice(0, 4);
-    res.render('cart', { products });
+    try {
+        const allProducts = await ItemService.getAll();
+        const products = allProducts.slice(0, 4);
+        res.render('cart', { products });
+    } catch (error) {
+        console.error('Error loading cart:', error);
+        res.render('cart', { 
+            products: [], 
+            error: 'Failed to load cart. Please try again later.' 
+        });
+    }
 });
 
 // Auth routes - GET (render forms)
