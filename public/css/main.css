@@ -947,6 +947,113 @@ button {
     max-width: 100%;
   }
 }
+.rating-section {
+  margin-top: 24px;
+  margin-bottom: 24px;
+  padding: 16px;
+  border: 1px solid #DFDEDC;
+  border-radius: 8px;
+  background-color: white;
+}
+.rating-section__title {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.rating-display {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.rating-display__stars {
+  color: gold;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+.rating-display__average {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #000000;
+}
+.rating-display__count {
+  color: #7B7B7B;
+  font-size: 0.85rem;
+}
+.rating-display__empty {
+  color: #7B7B7B;
+  font-style: italic;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.rating-selector {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.rating-selector__stars {
+  display: flex;
+  gap: 8px;
+}
+.rating-selector__stars .star {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #ddd;
+  user-select: none;
+}
+.rating-selector__stars .star:hover {
+  transform: scale(1.15);
+}
+.rating-selector__stars .star.active {
+  color: gold;
+}
+.rating-selector__submit {
+  padding: 8px 16px;
+  background-color: #f8f9fa;
+  color: #464545;
+  border: 1px solid #464545;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+.rating-selector__submit:hover {
+  background-color: rgb(233.125, 236.25, 239.375);
+}
+.rating-selector__submit:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .rating-section {
+    padding: 8px;
+  }
+  .rating-section__title {
+    font-size: 0.9rem;
+  }
+  .rating-display__stars {
+    font-size: 1rem;
+  }
+  .rating-display__average {
+    font-size: 1rem;
+  }
+  .rating-display__count {
+    font-size: 0.75rem;
+  }
+  .rating-selector__stars .star {
+    font-size: 1.3rem;
+  }
+  .rating-selector__submit {
+    font-size: 0.85rem;
+  }
+}
 .sell-page {
   display: flex;
   flex-direction: column;

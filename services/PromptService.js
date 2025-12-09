@@ -15,6 +15,15 @@ class PromptService {
         const res = await http.post('/products', promptData);
         return res.data;
     }
+
+    async addRating(id, rating) {
+        const product = await this.getById(id);
+        const updatedRatings = [...(product.ratings || []), rating];
+        const res = await http.patch(`/products/${id}`, { 
+            ratings: updatedRatings 
+        });
+        return res.data;
+    }
 }
 
 module.exports = new PromptService();

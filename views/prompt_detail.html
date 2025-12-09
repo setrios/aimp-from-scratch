@@ -16,6 +16,41 @@
                 </span>
             <% } %>
             <h4 class="prompt-detail__price">$<%= product.price %></h4>
+            
+            <!-- Rating Section -->
+            <div class="rating-section">
+                <h4 class="rating-section__title" data-i18n="rate-product">Rate this product</h4>
+                
+                <!-- Avg rating -->
+                <% if (product.ratings && product.ratings.length > 0) { %>
+                    <% 
+                        const avgRating = product.ratings.reduce((a, b) => a + b, 0) / product.ratings.length;
+                        const roundedRating = Math.round(avgRating);
+                        const fullStars = '★'.repeat(roundedRating);
+                        const emptyStars = '☆'.repeat(5 - roundedRating);
+                    %>
+                    <div class="rating-display">
+                        <span class="rating-display__stars"><%= fullStars + emptyStars %></span>
+                        <span class="rating-display__average"><%= avgRating.toFixed(1) %></span>
+                        <span class="rating-display__count">(<%= product.ratings.length %> ratings)</span>
+                    </div>
+                <% } else { %>
+                    <p class="rating-display__empty">No ratings yet</p>
+                <% } %>
+                
+                <!-- Star selector -->
+                <div class="rating-selector">
+                    <div class="rating-selector__stars" data-product-id="<%= product.id %>">
+                        <span class="star" data-value="1">☆</span>
+                        <span class="star" data-value="2">☆</span>
+                        <span class="star" data-value="3">☆</span>
+                        <span class="star" data-value="4">☆</span>
+                        <span class="star" data-value="5">☆</span>
+                    </div>
+                    <button class="rating-selector__submit" data-i18n="submit-rating">Rate</button>
+                </div>
+            </div>
+            
             <a href="" class="prompt-detail__cta-link">
                 <button class="prompt-detail__cta-button" data-i18n="add-to-cart">Add to cart</button>
             </a>

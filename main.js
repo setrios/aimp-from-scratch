@@ -5,6 +5,7 @@ const i18n = require('i18n');
 const ListView = require('./controllers/ListView');
 const FormController = require('./controllers/FormController');
 const ItemService = require('./services/ItemService');
+const PromptService = require('./services/PromptService');
 
 const app = express();
 
@@ -65,6 +66,37 @@ app.post('/signup', (req, res) => FormController.handleSignup(req, res));
 // Sell prompt routes
 app.get('/sell-prompt', (req, res) => FormController.renderSellPrompt(req, res));
 app.post('/sell-prompt', (req, res) => FormController.handleSellPrompt(req, res));
+
+// Adding rating
+app.post('/api/products/:id/rating', async (req, res) => {
+    try {
+        const { id } = req.params;
+        const { rating } = req.body;
+        
+        if (!rating || rating < 1 || rating > 5) {
+            return res.status(400).json({ 
+                success: false, 
+                error: 'Rating must be between 1 and 5' 
+            });
+        }
+        
+        const updatedProduct = await PromptService.addRating(id, rating);
+        
+        const http = require('./api/http');
+        http.clearCache();
+        
+        res.json({ 
+            success: true, 
+            product: updatedProduct 
+        });
+    } catch (error) {
+        console.error('Error adding rating:', error);
+        res.status(500).json({ 
+            success: false, 
+            error: 'Failed to add rating' 
+        });
+    }
+});
 
 // Start the server
 app.listen(3000, () => {

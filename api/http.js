@@ -14,12 +14,12 @@ const originalGet = http.get;
 http.get = function(url, config = {}) {
     const cacheKey = `${url}_${JSON.stringify(config.params || {})}`;
     const cached = cache.get(cacheKey);
-    
+
     // Return cached data if still valid
     if (cached && Date.now() - cached.timestamp < CACHE_TTL) {
         return Promise.resolve({ data: cached.data });
     }
-    
+
     // Make request and cache response
     return originalGet.call(this, url, config)
         .then(response => {
@@ -36,6 +36,32 @@ http.get = function(url, config = {}) {
                 return Promise.resolve({ data: cached.data });
             }
             throw error;
+        });
+};
+
+// Clear cache after PATCH
+const originalPatch = http.patch;
+http.patch = function(url, data, config) {
+    return originalPatch.call(this, url, data, config)
+        .then(response => {
+            // Очищаємо кеш для цього URL
+            const urlBase = url.split('?')[0];
+            for (let key of cache.keys()) {
+                if (key.startsWith(urlBase)) {
+                    cache.delete(key);
+                }
+            }
+            return response;
+        });
+};
+
+// Clear cache after POST
+const originalPost = http.post;
+http.post = function(url, data, config) {
+    return originalPost.call(this, url, data, config)
+        .then(response => {
+            cache.clear(); 
+            return response;
         });
 };
 

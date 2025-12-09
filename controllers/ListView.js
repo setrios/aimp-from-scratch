@@ -121,6 +121,11 @@ class ListView {
             // Compare as strings since IDs can be strings or numbers
             const similarProducts = allProducts.filter(p => String(p.id) !== String(id)).slice(0, 4); // take only 4 products
 
+            // Init ratings if not exists
+            if (!item.ratings) {
+                item.ratings = [];
+            }
+
             res.render('prompt_detail', {
                 product: item,
                 products: similarProducts
