@@ -1,0 +1,87 @@
+.
+├── api
+│   └── http.js
+├── controllers
+│   ├── FormController.js
+│   └── ListView.js
+├── db.json
+├── locales
+│   ├── en.json
+│   └── uk.json
+├── main.js
+├── package.json
+├── package-lock.json
+├── public
+│   ├── css
+│   │   ├── main.css
+│   │   └── main.css.map
+│   ├── images
+│   │   ├── logo.png
+│   │   ├── logo.svg
+│   │   ├── product_image_2.png
+│   │   ├── product_image_2.webp
+│   │   ├── product_image_3.png
+│   │   ├── product_image_3.webp
+│   │   ├── product_image.png
+│   │   ├── product_image.webp
+│   │   ├── seagul.png
+│   │   ├── seagul.svg
+│   │   ├── search.png
+│   │   ├── search.svg
+│   │   ├── upload.png
+│   │   ├── upload.svg
+│   │   ├── user.png
+│   │   └── user.webp
+│   └── js
+│       ├── rating.js
+│       └── router.js
+├── README.md
+├── scss
+│   ├── abstracts
+│   │   ├── _animations.scss
+│   │   ├── _functions.scss
+│   │   ├── _mixins.scss
+│   │   ├── _utilities.scss
+│   │   └── _variables.scss
+│   ├── base
+│   │   ├── _print.scss
+│   │   ├── _reset.scss
+│   │   └── _typography.scss
+│   ├── components
+│   │   ├── _buttons.scss
+│   │   ├── _cards.scss
+│   │   └── _forms.scss
+│   ├── layout
+│   │   ├── _footer.scss
+│   │   ├── _grid.scss
+│   │   └── _header.scss
+│   ├── main.scss
+│   ├── pages
+│   │   ├── _auth.scss
+│   │   ├── _cart.scss
+│   │   ├── _catalog.scss
+│   │   ├── _detail.scss
+│   │   ├── _home.scss
+│   │   └── _sell.scss
+│   ├── themes
+│   └── vendors
+├── services
+│   ├── ItemService.js
+│   ├── PromptService.js
+│   └── UserService.js
+├── tree.txt
+├── utils
+│   ├── Paginator.js
+│   └── validator.js
+└── views
+    ├── cart.html
+    ├── foot.html
+    ├── head.html
+    ├── home.html
+    ├── login.html
+    ├── prompt_detail.html
+    ├── prompt_list.html
+    ├── sell_prompt.html
+    └── signup.html
+
+410 directories, 2466 files

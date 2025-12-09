@@ -7,6 +7,11 @@
     min-height: 60vh;
     margin-bottom: $spacing-xxl;
 
+    background-image: url("../images/seagul.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
     &__title {
         font-family: $font-family-header;
         font-size: 5rem;
