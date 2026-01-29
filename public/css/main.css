@@ -609,6 +609,10 @@ button {
   border-color: #00ACAC;
   box-shadow: 0 0 0 3px #DEF3F3;
 }
+.auth-form__textarea,
+.sell-form__textarea {
+  resize: vertical;
+}
 
 .error-message {
   color: #E62727;
