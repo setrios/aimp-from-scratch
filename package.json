@@ -6,5 +6,10 @@
     "i18n": "^0.15.2",
     "json-server": "^1.0.0-beta.3",
     "sass": "^1.94.2"
+  },
+  "scripts": {
+    "build:css": "sass scss/main.scss public/css/main.css",
+    "db:start": "json-server --watch db.json --port 3001",
+    "start": "node main.js"
   }
 }
